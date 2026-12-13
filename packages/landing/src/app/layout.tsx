@@ -48,7 +48,7 @@ export const viewport: Viewport = {
 };
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
-  <html lang="en" data-theme="disco-dark">
+  <html lang="en" data-theme="disco-light">
     <head>
       <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
     </head>
