@@ -21,7 +21,7 @@ export const CardActions: FC<CardActionsProps> = ({ href, gameHref }) => (
     {gameHref && (
       <Link
         href={gameHref}
-        className="btn btn-outline btn-primary btn-sm gap-1"
+        className="btn btn-ghost btn-primary btn-sm gap-1"
         data-testid={`play-${keyOf(href)}`}>
         <PiGameController className="text-sm" />
         Play

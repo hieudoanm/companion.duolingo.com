@@ -10,7 +10,7 @@ const variantClass: Record<NonNullable<ButtonProps['variant']>, string> = {
   primary: 'btn-primary',
   secondary: 'btn-secondary',
   ghost: 'btn-ghost',
-  outline: 'btn-outline',
+  outline: 'btn-ghost',
 };
 
 const sizeClass: Record<NonNullable<ButtonProps['size']>, string> = {

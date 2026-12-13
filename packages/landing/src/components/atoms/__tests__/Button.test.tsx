@@ -9,7 +9,7 @@ describe('Button', () => {
         big
       </Button>
     );
-    expect(container.firstChild).toHaveClass('btn', 'btn-outline', 'btn-lg');
+    expect(container.firstChild).toHaveClass('btn', 'btn-ghost', 'btn-lg');
 
     rerender(
       <Button variant="ghost" size="sm">
