@@ -44,7 +44,8 @@
     "start": "next start",
     "tauri": "tauri",
     "lint:check": "eslint .",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
     "@mediapipe/camera_utils": "0.3.1675466862",
