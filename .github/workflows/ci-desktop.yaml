@@ -1,0 +1,148 @@
+name: CI / Desktop
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: ['master']
+    paths:
+      - 'packages/apps/mobile/tauri/**'
+      - '.github/workflows/ci-desktop.yaml'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'turbo.json'
+      - 'package.json'
+      - 'assets/**'
+      - 'scripts/**'
+  pull_request:
+    paths:
+      - 'packages/apps/mobile/tauri/**'
+      - '.github/workflows/ci-desktop.yaml'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'turbo.json'
+      - 'package.json'
+      - 'assets/**'
+      - 'scripts/**'
+  workflow_dispatch:
+
+concurrency:
+  group:
+    ci-desktop-${{ github.workflow }}-${{ github.event.pull_request.number ||
+    github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  desktop-quality:
+    name: Desktop - Quality
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6.1.1
+        with:
+          version: 12.30.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm typecheck
+
+      - name: Lint
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm lint
+
+      - name: Test
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm test:coverage
+
+      - name: Build web export
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm build
+
+      - name: Upload web export artifact
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: web-export
+          path: packages/apps/mobile/tauri/out
+          if-no-files-found: error
+          retention-days: 7
+
+  desktop-e2e:
+    name: Desktop - E2E
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6.1.1
+        with:
+          version: 12.30.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Playwright browsers
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run e2e tests
+        working-directory: packages/apps/mobile/tauri
+        run: pnpm run test:e2e
+
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: playwright-report
+          path: packages/apps/mobile/tauri/playwright-report
+          retention-days: 7
+
+  desktop-rust:
+    name: Desktop - Rust
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/apps/mobile/tauri/src-tauri
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Cache cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: packages/apps/mobile/tauri/src-tauri
+
+      - name: Format
+        run: cargo fmt --check
+
+      - name: Clippy
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Check
+        run: cargo check

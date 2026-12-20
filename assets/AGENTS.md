@@ -13,7 +13,7 @@ Rules for working in `assets/`.
 
 ```bash
 ./assets/svg-to-png.sh    # regenerate branding/png/ (requires rsvg-convert)
-./assets/sync-assets.sh   # copy branding into packages/landing/public/
+./assets/sync-assets.sh   # copy branding into package public dirs
 ```
 
 ## Conventions
@@ -30,8 +30,9 @@ Rules for working in `assets/`.
 
 ## Validation
 
-Regenerated PNGs committed alongside the SVG change; `packages/landing/public/`
-assets in sync after `sync-assets.sh`.
+Regenerated PNGs committed alongside the SVG change;
+`packages/landing/public/` + `packages/apps/mobile/tauri/public/` assets in sync
+after `sync-assets.sh`.
 
 ## Brand mark
 

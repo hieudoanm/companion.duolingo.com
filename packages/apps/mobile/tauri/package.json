@@ -1,0 +1,101 @@
+{
+  "name": "@duolingo-companion/mobile",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Duolingo Companion \u2014 Tauri desktop app (Next.js static export + Rust shell)",
+  "keywords": [
+    "duolingo-companion",
+    "education",
+    "languages",
+    "dictionary",
+    "sign-language",
+    "learning"
+  ],
+  "homepage": "https://github.com/hieudoanm/companion.duolingo.com/releases/tag/latest",
+  "bugs": {
+    "url": "https://github.com/hieudoanm/companion.duolingo.com/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/hieudoanm/companion.duolingo.com.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --cache --write .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "predev": "rimraf .next && kill-port 3100",
+    "dev": "next dev --turbopack -p 3100",
+    "prebuild": "rimraf .next out",
+    "build": "next build",
+    "prestart": "kill-port 3100",
+    "start": "next start -p 3100",
+    "tauri": "tauri",
+    "lint:check": "eslint .",
+    "test:coverage": "vitest run --coverage",
+    "e2e:screenshots": "node e2e/screenshots.mjs",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@mediapipe/camera_utils": "0.3.1675466862",
+    "@mediapipe/drawing_utils": "0.3.1675466124",
+    "@mediapipe/hands": "0.4.1675469240",
+    "@tanstack/react-query": "5.108.9",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-notification": "2.8.1",
+    "@tauri-apps/plugin-updater": "2.14.1",
+    "idb": "8.0.4",
+    "marked": "18.4.2",
+    "next": "16.5.3",
+    "onnxruntime-web": "1.31.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-icons": "5.7.0",
+    "three": "0.187.0",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/turbopack": "4.3.5",
+    "@tauri-apps/cli": "2.13.1",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "babel-plugin-react-compiler": "1.0.0",
+    "daisyui": "5.8.3",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "6.2.9",
+    "jsdom": "31.3.0",
+    "json5": "2.2.3",
+    "kill-port": "2.0.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "raw-loader": "4.0.2",
+    "rimraf": "6.1.5",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  }
+}

@@ -10,12 +10,12 @@ describe('HomePage', () => {
         name: 'Every subject is a game.',
       })
     ).toBeInTheDocument();
-    expect(
-      screen.getAllByRole('link', { name: 'Browse the games' })[0]
-    ).toHaveAttribute('href', '/games');
-    expect(
-      screen.getByRole('link', { name: 'Open the games hub' })
-    ).toHaveAttribute('href', '/games');
+    for (const link of screen.getAllByRole('link', { name: 'Get the app' })) {
+      expect(link).toHaveAttribute(
+        'href',
+        'https://github.com/hieudoanm/companion.duolingo.com'
+      );
+    }
   });
 
   it('renders features, steps and the open-source card', () => {

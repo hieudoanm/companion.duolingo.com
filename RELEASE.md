@@ -17,7 +17,7 @@ no API routes.
 
 Desktop installers (Tauri: `.dmg`, `.exe`, `.AppImage`, `.deb`) are not yet
 published by CI — build them locally with `pnpm tauri build` in
-`packages/landing`.
+`packages/apps/mobile/tauri`.
 
 ## Install
 
@@ -37,15 +37,15 @@ Or build from source:
 git clone https://github.com/hieudoanm/companion.duolingo.com
 cd duolingo-companion
 pnpm install
-pnpm build          # → packages/landing/out/
-pnpm tauri build    # desktop installers (not published by CI)
+pnpm --filter @duolingo-companion/mobile build   # → packages/apps/mobile/tauri/out/
+pnpm --filter @duolingo-companion/mobile tauri build   # desktop installers (not published by CI)
 ```
 
 ## Quick start
 
 ```sh
 # Open the landing page
-open packages/landing/out/index.html
+open packages/apps/mobile/tauri/out/index.html
 
 # Or run the dev server
 pnpm dev            # web app on :3000

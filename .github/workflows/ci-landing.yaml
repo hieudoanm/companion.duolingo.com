@@ -57,13 +57,13 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Typecheck
-        run: pnpm typecheck
+        run: pnpm --filter @duolingo-companion/landing typecheck
 
       - name: Lint
-        run: pnpm lint
+        run: pnpm --filter @duolingo-companion/landing lint
 
       - name: Test
-        run: pnpm test
+        run: pnpm --filter @duolingo-companion/landing test
 
       # BASE_PATH=/companion.duolingo.com matches the GitHub Pages project-site URL.
       - name: Build landing (Next.js static export)

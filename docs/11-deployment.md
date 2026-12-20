@@ -73,7 +73,7 @@ Prefer to build it yourself? Clone, install, and build in three steps:
 
 ```bash
 git clone https://github.com/hieudoanm/companion.duolingo.com.git
-cd packages/app/hybrid/education/duolingo-companion
+cd packages/apps/mobile/tauri
 pnpm install
 pnpm tauri build
 ```
@@ -103,7 +103,7 @@ Learn words, look them up, and recognise signs — all in one app.
 ### 🔨 Project Foundation
 
 - Monorepo scaffold following the `psychology` app conventions
-  (`packages/app/hybrid/education/duolingo-companion`)
+  (`packages/apps/mobile/tauri`)
 - Next.js static export validated against Tauri's `dist` expectations
 - Tauri desktop shell boots and loads the exported Next.js build
 - Shared design system: DaisyUI `duolingo-companion` theme (light default) with
@@ -198,11 +198,13 @@ Duolingo Companion ships as a Tauri 2 desktop app and a static web export.
 
 ```bash
 pnpm build          # static export to out/
-pnpm tauri build    # platform bundles into src-tauri/target/release/bundle/
+pnpm --filter @duolingo-companion/mobile tauri build   # bundles into src-tauri/target/release/bundle/
 ```
 
-CI (`.github/workflows/ci-app-hybrid-education-duolingo-companion.yaml`) builds
-every platform on pushes touching this app:
+No CI release job — desktop installers are not built by CI; build locally. The
+workflow that covers this app is `.github/workflows/ci-desktop.yaml` (quality,
+e2e, Rust checks). Historically the table below described a multi-platform
+pipeline:
 
 | Platform | Artifacts           |
 | -------- | ------------------- |
@@ -227,10 +229,11 @@ Releases must be signed with the key whose public half is embedded in
 
 ## Web
 
-The site's root post-build script rebuilds each hybrid app with
-`BASE_PATH=/downloads/<slug>` and copies `out/` to `docs/downloads/<slug>/`. For
-duolingo-companion this yields
-<https://hieudoanm.github.io/downloads/companion.duolingo.com/>.
+`packages/landing` builds with `BASE_PATH=/companion.duolingo.com` and deploys
+to GitHub Pages → <https://hieudoanm.github.io/companion.duolingo.com/>. The app
+package builds with no basePath for the Tauri shell; its `out/` can also be
+served statically (see `Dockerfile` / `docker-compose.yaml` in
+`packages/apps/mobile/tauri`).
 
 Because of the base path:
 

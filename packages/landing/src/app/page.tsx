@@ -1,6 +1,5 @@
 import type { Metadata, NextPage } from 'next';
 import type { FC } from 'react';
-import Link from 'next/link';
 import {
   PiBookOpen,
   PiBrain,
@@ -114,11 +113,13 @@ const FlashcardCard: FC = () => (
           languages · flashcards
         </p>
       </div>
-      <Link
-        href="/games"
+      <a
+        href={REPO}
+        target="_blank"
+        rel="noreferrer"
         className="text-primary ml-auto shrink-0 text-xs font-semibold">
-        all games ↗
-      </Link>
+        get the app ↗
+      </a>
     </div>
     <div className="divide-base-300 divide-y">
       <div className="px-5 py-4 text-center">
@@ -163,9 +164,13 @@ const HomePage: NextPage = () => (
           offline-capable, and free forever.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-3">
-          <Link href="/games" className="btn btn-primary">
-            Browse the games
-          </Link>
+          <a
+            href={REPO}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-primary">
+            Get the app
+          </a>
           <a
             href={REPO}
             target="_blank"
@@ -272,9 +277,13 @@ const HomePage: NextPage = () => (
           <p className="text-base-content/60 mx-auto mb-5 max-w-md text-sm">
             Pick a subject, play a round, and let the streak do the rest.
           </p>
-          <Link href="/games" className="btn btn-primary">
-            Open the games hub
-          </Link>
+          <a
+            href={REPO}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-primary">
+            Get the app
+          </a>
         </div>
       </div>
     </section>

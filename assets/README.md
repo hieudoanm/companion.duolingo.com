@@ -10,7 +10,7 @@ assets/
 │   ├── svg/           # canonical sources (logo variants, og.svg, icon.svg)
 │   └── png/           # generated output — never edit
 ├── svg-to-png.sh      # svg/* -> png/* via rsvg-convert
-└── sync-assets.sh     # branding -> packages/landing/public/
+└── sync-assets.sh     # branding -> packages/{landing,apps/mobile/tauri}/public/
 ```
 
 ## SVG sources
@@ -37,7 +37,8 @@ assets/sync-assets.sh    # copies SVGs into public/, renders og.png, icon PNGs,
 ## Content rules
 
 - SVGs are the source of truth; PNGs under `branding/png/` and
-  `packages/landing/public/` are generated — never edit them by hand.
+  `packages/landing/public/` + `packages/apps/mobile/tauri/public/` are
+  generated — never edit them by hand.
 - Palette: Duolingo Companion blue `#2563EB` tile, white mark strokes;
   light/dark variants differ only in wordmark colour.
 - `og.svg` is 1280×630 viewBox rendered at 1200×630; keep text inside the safe

@@ -8,7 +8,6 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: 'export',
   basePath: BASE_PATH,
-  transpilePackages: ['marked'],
   env: {
     NEXT_PUBLIC_BASE_PATH: BASE_PATH,
   },
@@ -19,10 +18,6 @@ const nextConfig: NextConfig = {
     rules: {
       '*.css': {
         loaders: ['@tailwindcss/turbopack'],
-      },
-      '*.md': {
-        loaders: ['raw-loader'],
-        as: '*.js',
       },
     },
   },

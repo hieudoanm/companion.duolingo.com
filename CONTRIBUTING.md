@@ -16,8 +16,9 @@ pnpm dev          # web app on http://localhost:3000
 
 ## Layout
 
-- `packages/landing/` — the app: Next.js 16 static export + Tauri 2 shell
-  (`src-tauri/`), Jest unit tests, Playwright e2e.
+- `packages/apps/mobile/tauri/` — the app: Next.js 16 static export + Tauri 2
+  shell (`src-tauri/`), Vitest unit tests, Playwright e2e.
+- `packages/landing/` — marketing site → GitHub Pages.
 - `docs/` — numbered spec docs (requirements → operations).
 - `assets/branding/` — logo SVG sources + `brand.sh` to rasterise PNGs.
 - `scripts/` — install helpers for end users.

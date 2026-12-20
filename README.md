@@ -30,12 +30,12 @@ A shared gamification layer tracks XP and daily streaks in IndexedDB.
 ```bash
 pnpm install          # pnpm 12 + Node 26
 pnpm dev              # http://localhost:3000
-pnpm build            # static export → packages/landing/out/
+pnpm build            # static export → out/ in each package
 pnpm test             # Vitest unit tests
-pnpm test:e2e         # Playwright (from packages/landing)
+pnpm test:e2e         # Playwright
 ```
 
-Desktop app: `pnpm --filter @duolingo-companion/landing tauri dev|build`, or
+Desktop app: `pnpm --filter @duolingo-companion/mobile tauri dev|build`, or
 `./scripts/install-local.sh` to build installers from source /
 `./scripts/install.sh` to fetch the latest release.
 

@@ -10,8 +10,9 @@ for desktop.
 ```text
 duolingo-companion/
 ├── packages/
-│   └── landing/          # the app — Next.js static export + Tauri shell
-│       ├── src/          # app/ routes (marketing home + games/), components/, games/
+│   ├── landing/          # marketing site — Next.js static export → GitHub Pages
+│   └── apps/mobile/tauri/  # the app — Next.js static export + Tauri 2 shell
+│       ├── src/          # app/ routes (/ + games/), components/, games/
 │       ├── src-tauri/    # Tauri 2 shell (updater, dialog, notification)
 │       ├── public/       # manifest, sw.js, icons, data/, models/, audio/
 │       └── e2e/          # Playwright specs
@@ -27,19 +28,20 @@ Run from the repo root (pnpm 12 + Node 26, Turborepo):
 ```bash
 pnpm install
 pnpm dev            # turbo dev — web app on :3000
-pnpm build          # turbo build → packages/landing/out/
+pnpm build          # turbo build → out/ in each package
 pnpm typecheck      # tsc --noEmit
 pnpm lint           # eslint
 pnpm test           # vitest (serialised)
 pnpm format         # prettier --write
 ```
 
-App specifics (`packages/landing`):
+App specifics (`packages/apps/mobile/tauri`, `@duolingo-companion/mobile`):
 
 ```bash
-pnpm --filter @duolingo-companion/landing test:e2e   # Playwright
-pnpm --filter @duolingo-companion/landing tauri dev  # desktop shell
-pnpm --filter @duolingo-companion/landing tauri build
+pnpm --filter @duolingo-companion/mobile dev         # web app on :3100
+pnpm --filter @duolingo-companion/mobile test:e2e   # Playwright
+pnpm --filter @duolingo-companion/mobile tauri dev  # desktop shell
+pnpm --filter @duolingo-companion/mobile tauri build
 ./scripts/install-local.sh              # build web export + desktop bundle
 ./scripts/install.sh                    # download latest release installer
 ```
@@ -48,24 +50,26 @@ pnpm --filter @duolingo-companion/landing tauri build
 
 - Arrow functions for all function declarations and component exports; `FC` type
   for components; `@/*` path aliases.
-- DaisyUI component classes; themes `duolingo-dark` (default) / `duolingo-light`
-  via `data-theme`, persisted in `localStorage['duolingo:theme']`.
+- DaisyUI component classes; themes `duolingo-light` (default) / `duolingo-dark`
+  via `data-theme`, persisted in `localStorage['duolingo-companion:theme']`.
 - Each game is a self-contained folder under `src/games/`: `index.tsx` (UI) and
   `utils.ts` (pure logic); stateful games also split `use<Name>.ts` +
   `constants.ts`.
 - Progress (XP + streak) lives in IndexedDB via `src/lib/progress.ts`; scoring
   is pure (`applyActivity`).
 - Static assets are fetched at runtime through `src/lib/publicPaths.ts`, which
-  respects `BASE_PATH` (GitHub Pages project site → `/duolingo-companion`).
+  respects `NEXT_PUBLIC_BASE_PATH` (empty for the Tauri build).
 - `console.*` stripped in production via `compiler.removeConsole`.
 - Shared repo conventions: Conventional Commits (commitlint), lint-staged +
   Prettier on commit, Renovate with pinned ranges.
 
 ## CI
 
-- `.github/workflows/ci.yaml` — `Landing - Build` (typecheck/lint/vitest with
-  coverage thresholds, `next build` with `BASE_PATH=/companion.duolingo.com`,
+- `.github/workflows/ci-landing.yaml` — `Landing - Build`
+  (typecheck/lint/vitest, `next build` with `BASE_PATH=/companion.duolingo.com`,
   Playwright e2e) and `Landing - Deploy` to GitHub Pages on `master`.
+- `.github/workflows/ci-desktop.yaml` — app quality (typecheck/lint/vitest
+  coverage/build), Playwright e2e, and Rust fmt/clippy/check for `src-tauri`.
 - No release job — desktop installers are not built by CI; `pnpm tauri build`
   locally.
 

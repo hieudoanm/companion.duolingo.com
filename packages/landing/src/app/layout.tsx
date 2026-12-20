@@ -1,20 +1,17 @@
 import type { Metadata, Viewport } from 'next';
+import type { FC, ReactNode } from 'react';
 import '@/styles/globals.css';
-import { SWProvider } from '@/providers/SWProvider';
-import { NativeProvider } from '@/providers/NativeProvider';
-import { QueryProvider } from '@/providers/QueryProvider';
-import { Header } from '@/components/organisms/Header';
-import { FC, ReactNode } from 'react';
 
 export const metadata: Metadata = {
   title: 'Duolingo Companion',
-  description: 'Learn languages — vocabulary, dictionary and sign language',
+  description:
+    'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
   metadataBase: new URL('https://hieudoanm.github.io/companion.duolingo.com/'),
   openGraph: {
     type: 'website',
     siteName: 'Duolingo Companion',
     url: 'https://hieudoanm.github.io/companion.duolingo.com/',
-    title: 'Learn by playing',
+    title: 'Every subject is a game.',
     description:
       'Vocabulary, economics, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
     images: [
@@ -28,37 +25,29 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Learn by playing',
+    title: 'Every subject is a game.',
     description:
       'Vocabulary, economics, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
     images: ['/og/og.png'],
   },
-  manifest: '/manifest.json',
-  appleWebApp: {
-    capable: true,
-    statusBarStyle: 'black-translucent',
-    title: 'Duolingo Companion',
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: 'any' },
+    ],
+    apple: '/apple-touch-icon.png',
   },
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
 };
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
   <html lang="en" data-theme="duolingo-light">
-    <head>
-      <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
-    </head>
-    <body className="bg-base-100 text-base-content h-screen overflow-y-auto font-mono">
-      <Header />
-      <SWProvider>
-        <NativeProvider>
-          <QueryProvider>{children}</QueryProvider>
-        </NativeProvider>
-      </SWProvider>
+    <body className="bg-base-100 text-base-content min-h-screen font-mono">
+      {children}
     </body>
   </html>
 );
