@@ -49,12 +49,3 @@ pnpm dev   # dev server on :3000
 - IndexedDB is available in Vitest through `fake-indexeddb` (auto-loaded in
   `vitest.setup.ts`)
 - Keep global coverage ≥ 80% — enforced by `vitest.config.ts`
-
-## Docs
-
-Update the feature inventory in `docs/DOWNLOADS.md` when shipping features and
-regenerate it after touching packaging config:
-
-```bash
-python3 packages/app/hybrid/scripts/generate-downloads-md.py
-```

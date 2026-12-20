@@ -245,5 +245,4 @@ Because of the base path:
 1. `pnpm test` green (coverage ≥ 80%)
 2. `pnpm lint` clean
 3. `pnpm build` exports without errors
-4. `python3 packages/app/hybrid/scripts/generate-downloads-md.py` up to date
-5. Version bumped in `package.json` + `tauri.conf.json`
+4. Version bumped in `package.json` + `tauri.conf.json`
