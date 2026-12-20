@@ -13,7 +13,7 @@ export const ThemeToggle: FC = () => {
       onClick={toggleTheme}
       aria-label="Toggle theme"
       data-testid="theme-toggle">
-      {theme === 'disco-dark' ? (
+      {theme === 'duolingo-dark' ? (
         <PiSun className="text-lg" />
       ) : (
         <PiMoon className="text-lg" />

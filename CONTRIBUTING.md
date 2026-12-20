@@ -1,4 +1,4 @@
-# Contributing to disco
+# Contributing to duolingo-companion
 
 ## Setup
 

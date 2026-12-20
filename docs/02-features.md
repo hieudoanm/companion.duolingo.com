@@ -1,3 +1,3 @@
 # 02 — Features
 
-User-visible behaviour for Education Disco.
+User-visible behaviour for Education Duolingo Companion.

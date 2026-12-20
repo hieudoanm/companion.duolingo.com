@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
 #
-# install.sh — download the latest disco desktop release for this machine.
+# install.sh — download the latest duolingo-companion desktop release for this machine.
 #
 # Usage:
 #   ./scripts/install.sh [--macos|--linux|--windows|--all] [DEST]
 #
 # Assets are expected on the rolling "latest" GitHub release as Tauri
-# bundles (Disco_<version>_<target>.<ext>). Until desktop CI publishes
+# bundles (Duolingo Companion_<version>_<target>.<ext>). Until desktop CI publishes
 # them, use scripts/install-local.sh to build from source.
 
 set -euo pipefail
 
-REPO="hieudoanm/disco"
+REPO="hieudoanm/companion.duolingo.com"
 BASE="https://github.com/${REPO}/releases/latest/download"
 DEST="${HOME}/Downloads"
 OS=""
@@ -47,19 +47,19 @@ case "$OS" in
   darwin|macos|osx)
     arch="$(uname -m)"
     [ "$arch" = "arm64" ] && target="aarch64" || target="x64"
-    fetch "$BASE/Disco_latest_${target}.dmg" "Disco-${target}.dmg" ;;
+    fetch "$BASE/duolingo-companion_latest_${target}.dmg" "Duolingo Companion-${target}.dmg" ;;
   linux)
     arch="$(uname -m)"
-    fetch "$BASE/disco_latest_${arch}.AppImage" "disco-${arch}.AppImage"
-    chmod +x "$DEST/disco-${arch}.AppImage" ;;
+    fetch "$BASE/duolingo-companion_latest_${arch}.AppImage" "duolingo-companion-${arch}.AppImage"
+    chmod +x "$DEST/duolingo-companion-${arch}.AppImage" ;;
   msys*|mingw*|cygwin*|windows|win)
-    fetch "$BASE/Disco_latest_x64-setup.exe" "Disco-setup.exe" ;;
+    fetch "$BASE/duolingo-companion_latest_x64-setup.exe" "duolingo-companion-setup.exe" ;;
   all)
-    fetch "$BASE/Disco_latest_aarch64.dmg" "Disco-aarch64.dmg"
-    fetch "$BASE/Disco_latest_x64.dmg" "Disco-x64.dmg"
-    fetch "$BASE/disco_latest_amd64.AppImage" "disco-amd64.AppImage"
-    chmod +x "$DEST/disco-amd64.AppImage"
-    fetch "$BASE/Disco_latest_x64-setup.exe" "Disco-setup.exe" ;;
+    fetch "$BASE/duolingo-companion_latest_aarch64.dmg" "duolingo-companion-aarch64.dmg"
+    fetch "$BASE/duolingo-companion_latest_x64.dmg" "duolingo-companion-x64.dmg"
+    fetch "$BASE/duolingo-companion_latest_amd64.AppImage" "duolingo-companion-amd64.AppImage"
+    chmod +x "$DEST/duolingo-companion-amd64.AppImage"
+    fetch "$BASE/duolingo-companion_latest_x64-setup.exe" "duolingo-companion-setup.exe" ;;
   *)
     echo "unsupported OS: $OS" >&2
     exit 1 ;;

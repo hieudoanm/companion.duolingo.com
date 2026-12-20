@@ -1,7 +1,7 @@
 [package]
-name = "disco"
+name = "duolingo-companion"
 version = "0.0.1"
-description = "Disco"
+description = "Duolingo Companion"
 authors = ["hieudoanm <hieu.doan.professional@gmail.com>"]
 edition = "2021"
 rust-version = "1.90"

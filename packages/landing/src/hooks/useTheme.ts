@@ -2,16 +2,18 @@
 
 import { useEffect, useSyncExternalStore } from 'react';
 
-export type Theme = 'disco-light' | 'disco-dark';
+export type Theme = 'duolingo-light' | 'duolingo-dark';
 
-const THEME_KEY = 'disco:theme';
-const THEME_EVENT = 'disco:theme-change';
-const DEFAULT_THEME: Theme = 'disco-dark';
+const THEME_KEY = 'duolingo:theme';
+const THEME_EVENT = 'duolingo:theme-change';
+const DEFAULT_THEME: Theme = 'duolingo-dark';
 
 const readStoredTheme = (): Theme => {
   try {
     const raw = window.localStorage.getItem(THEME_KEY);
-    return raw === 'disco-light' || raw === 'disco-dark' ? raw : DEFAULT_THEME;
+    return raw === 'duolingo-light' || raw === 'duolingo-dark'
+      ? raw
+      : DEFAULT_THEME;
   } catch {
     return DEFAULT_THEME;
   }
@@ -40,7 +42,8 @@ export const useTheme = (): { theme: Theme; toggleTheme: () => void } => {
   return {
     theme,
     toggleTheme: () => {
-      const next: Theme = theme === 'disco-dark' ? 'disco-light' : 'disco-dark';
+      const next: Theme =
+        theme === 'duolingo-dark' ? 'duolingo-light' : 'duolingo-dark';
       try {
         window.localStorage.setItem(THEME_KEY, next);
       } catch {

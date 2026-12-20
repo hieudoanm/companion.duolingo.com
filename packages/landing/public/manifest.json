@@ -1,6 +1,6 @@
 {
-  "name": "Disco",
-  "short_name": "Disco",
+  "name": "Duolingo Companion",
+  "short_name": "Duolingo Companion",
   "description": "Learn languages \u2014 vocabulary, dictionary and sign language.",
   "start_url": "/",
   "scope": "/",
@@ -17,8 +17,8 @@
   "related_applications": [],
   "shortcuts": [
     {
-      "name": "Open Disco",
-      "short_name": "Disco",
+      "name": "Open Duolingo Companion",
+      "short_name": "Duolingo Companion",
       "description": "Learn languages \u2014 vocabulary, dictionary and sign language.",
       "url": "/",
       "icons": [

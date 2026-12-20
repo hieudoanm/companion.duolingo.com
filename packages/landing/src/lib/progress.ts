@@ -12,7 +12,7 @@ export const DEFAULT_PROGRESS: Progress = {
   lastActive: '',
 };
 
-const DB_NAME = 'disco';
+const DB_NAME = 'duolingo-companion';
 const STORE_NAME = 'progress';
 const STATS_KEY = 'stats';
 const DAY_MS = 24 * 60 * 60 * 1000;

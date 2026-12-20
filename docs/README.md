@@ -1,4 +1,4 @@
-# Education Disco — Product Specification
+# Education Duolingo Companion — Product Specification
 
 Product strategy · Functional requirements · Architecture · Data model ·
 Delivery roadmap
@@ -29,15 +29,15 @@ Delivery roadmap
 
 ## 1. Product vision
 
-Education Disco is a hybrid application built with Next.js, Tauri, and
-TypeScript, running on web, desktop, and mobile.
+Education Duolingo Companion is a hybrid application built with Next.js, Tauri,
+and TypeScript, running on web, desktop, and mobile.
 
 ## 2. Target users
 
-| Persona   | Primary need                      | Desired outcome                                   |
-| --------- | --------------------------------- | ------------------------------------------------- |
-| End user  | Use Education Disco on any device | Cross-platform access to education disco features |
-| Developer | Build and extend Education Disco  | Reproducible development and deployment           |
+| Persona   | Primary need                                   | Desired outcome                                                |
+| --------- | ---------------------------------------------- | -------------------------------------------------------------- |
+| End user  | Use Education Duolingo Companion on any device | Cross-platform access to education duolingo-companion features |
+| Developer | Build and extend Education Duolingo Companion  | Reproducible development and deployment                        |
 
 ## 3. Scope and priorities
 
@@ -51,11 +51,11 @@ specification.
 
 ## 5. User journeys
 
-### Journey A — Use Education Disco
+### Journey A — Use Education Duolingo Companion
 
-Goal: complete a core workflow in Education Disco.
+Goal: complete a core workflow in Education Duolingo Companion.
 
-1. Open Education Disco.
+1. Open Education Duolingo Companion.
 2. Select a feature.
 3. Complete the task.
 

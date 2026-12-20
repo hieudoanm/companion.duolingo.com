@@ -65,11 +65,11 @@ jobs:
       - name: Test
         run: pnpm test
 
-      # BASE_PATH=/disco matches the GitHub Pages project-site URL.
+      # BASE_PATH=/companion.duolingo.com matches the GitHub Pages project-site URL.
       - name: Build landing (Next.js static export)
         working-directory: packages/landing
         env:
-          BASE_PATH: /disco
+          BASE_PATH: /companion.duolingo.com
         run: pnpm run build
 
       - name: Install Playwright browsers

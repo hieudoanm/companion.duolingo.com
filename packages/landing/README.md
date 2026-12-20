@@ -1,9 +1,9 @@
-# @disco/landing
+# @duolingo-companion/landing
 
 "I Learn" — Duolingo-style language learning: vocabulary flashcards, dictionary,
 sign-language recognition and ear-training games. Next.js 16 + React 19 +
 Tailwind CSS 4 (DaisyUI 5), static export packaged with Tauri 2 for desktop.
-Deployed to GitHub Pages under `/disco/` (`BASE_PATH`).
+Deployed to GitHub Pages under `/companion.duolingo.com/` (`BASE_PATH`).
 
 ## Commands
 
@@ -35,9 +35,9 @@ pnpm tauri dev|build # desktop shell
 ## Conventions
 
 - Arrow functions only; `FC` for components; `@/*` path aliases.
-- DaisyUI classes; themes `disco-light` (default) / `disco-dark` via
-  `data-theme`, persisted in `localStorage['disco:theme']`.
+- DaisyUI classes; themes `duolingo-light` (default) / `duolingo-dark` via
+  `data-theme`, persisted in `localStorage['duolingo:theme']`.
 - Progress scoring is pure (`applyActivity`) — never recompute in components.
-- Static assets go through `src/lib/publicPaths.ts` so `BASE_PATH=/disco` works
-  on GitHub Pages.
+- Static assets go through `src/lib/publicPaths.ts` so
+  `BASE_PATH=/companion.duolingo.com` works on GitHub Pages.
 - See `AGENTS.md` for the full game/layout rules.

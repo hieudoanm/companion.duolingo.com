@@ -99,7 +99,7 @@ const ITEMS = [
 const HomePage: NextPage = () => {
   return (
     <GamesTemplate
-      title="Disco"
+      title="Duolingo Companion"
       subtitle="Learn languages — vocabulary, dictionary and sign language."
       items={ITEMS}
     />

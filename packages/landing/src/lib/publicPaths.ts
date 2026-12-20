@@ -1,5 +1,5 @@
 /**
- * Public asset base path. Empty in dev/Tauri builds, `/downloads/disco` in
+ * Public asset base path. Empty in dev/Tauri builds, `/companion.duolingo.com` in
  * the GitHub Pages web deployment (see scripts/post-build.sh).
  */
 export const PUBLIC_BASE: string = process.env.NEXT_PUBLIC_BASE_PATH ?? '';

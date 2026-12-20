@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
 
-const REPO = 'https://github.com/hieudoanm/disco';
+const REPO = 'https://github.com/hieudoanm/companion.duolingo.com';
 
 const FEATURES = [
   {
@@ -122,7 +122,7 @@ const FlashcardCard: FC = () => (
     </div>
     <div className="divide-base-300 divide-y">
       <div className="px-5 py-4 text-center">
-        <p className="text-base-content/50 m-0 mb-1 font-mono text-xs uppercase tracking-widest">
+        <p className="text-base-content/50 m-0 mb-1 font-mono text-xs tracking-widest uppercase">
           Korean
         </p>
         <p className="text-base-content m-0 font-serif text-3xl font-bold">
@@ -152,15 +152,15 @@ const HomePage: NextPage = () => (
     <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 py-16 lg:grid-cols-2 lg:py-24">
       <div>
         <p className="text-primary mb-3 font-mono text-xs font-semibold tracking-widest uppercase">
-          Disco — learn by playing
+          Duolingo Companion — learn by playing
         </p>
         <h1 className="text-base-content m-0 font-serif text-4xl leading-tight font-bold tracking-tight sm:text-5xl">
           Every subject is a game.
         </h1>
         <p className="text-base-content/60 mt-4 max-w-lg text-base">
-          Disco turns vocabulary, maths, neuroscience, chemistry and more into
-          interactive pages you can play through — self-paced, offline-capable,
-          and free forever.
+          Duolingo Companion turns vocabulary, maths, neuroscience, chemistry
+          and more into interactive pages you can play through — self-paced,
+          offline-capable, and free forever.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <Link href="/games" className="btn btn-primary">
@@ -249,8 +249,8 @@ const HomePage: NextPage = () => (
             Open source, hackable
           </h3>
           <p className="text-base-content/60 mx-auto mb-4 max-w-md text-sm">
-            Next.js and React end to end — every game is a self-contained
-            folder of pure logic plus UI. Issues and pull requests welcome.
+            Next.js and React end to end — every game is a self-contained folder
+            of pure logic plus UI. Issues and pull requests welcome.
           </p>
           <a
             href={REPO}

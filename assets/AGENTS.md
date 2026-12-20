@@ -23,8 +23,8 @@ Rules for working in `assets/`.
 - `sync-assets.sh` maps `og.svg` → `public/og/og.svg` + `og.png` (1200×630),
   `icon.svg` → `public/icons/icon.svg` + every `icon-*.png` at its filename
   size, and rebuilds `public/favicon.ico` via ImageMagick.
-- Palette: DISCO blue `#2563EB` tile with white mark strokes; light/dark logo
-  variants differ only in wordmark colour.
+- Palette: Duolingo Companion blue `#2563EB` tile with white mark strokes;
+  light/dark logo variants differ only in wordmark colour.
 - `og.svg` is a 1280×630 viewBox rendered at 1200×630; keep text inside the safe
   margins.
 

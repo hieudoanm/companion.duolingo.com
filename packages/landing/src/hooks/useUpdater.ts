@@ -16,14 +16,17 @@ export const useUpdater = (): void => {
       if (cancelled || !update) return;
       const apply = await ask(
         `Version ${update.version} is available. Download and install now?`,
-        { title: 'Disco update', kind: 'info' }
+        { title: 'Duolingo Companion update', kind: 'info' }
       );
       if (cancelled || !apply) return;
       await update.downloadAndInstall();
-      await message('Update installed. Restart Disco to apply it.', {
-        title: 'Disco update',
-        kind: 'info',
-      });
+      await message(
+        'Update installed. Restart Duolingo Companion to apply it.',
+        {
+          title: 'Duolingo Companion update',
+          kind: 'info',
+        }
+      );
     };
     void run().catch(() => undefined);
     return () => {

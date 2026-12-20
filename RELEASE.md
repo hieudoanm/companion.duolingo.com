@@ -1,18 +1,19 @@
-# disco (latest)
+# duolingo-companion (latest)
 
-Rolling release of the disco web export — the static Next.js build served at
-<https://hieudoanm.github.io/disco/>.
+Rolling release of the duolingo-companion web export — the static Next.js build
+served at <https://hieudoanm.github.io/companion.duolingo.com/>.
 
-"disco" (I Learn) is a Duolingo-style language learning app: vocabulary
-flashcards, dictionary, sign-language recognition, and an ear-training music
-game. Built with Next.js 16 + React 19 + Tailwind CSS 4 (DaisyUI 5), packaged
-with Tauri 2 for desktop. Static export only — no server, no API routes.
+"duolingo-companion" (I Learn) is a Duolingo-style language learning app:
+vocabulary flashcards, dictionary, sign-language recognition, and an
+ear-training music game. Built with Next.js 16 + React 19 + Tailwind CSS 4
+(DaisyUI 5), packaged with Tauri 2 for desktop. Static export only — no server,
+no API routes.
 
 ## Assets
 
-| Asset              | Contents                                                                    |
-| ------------------ | --------------------------------------------------------------------------- |
-| `disco-web.tar.gz` | Static site export (`out/`) — extract and serve with any static file server |
+| Asset                           | Contents                                                                    |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| `duolingo-companion-web.tar.gz` | Static site export (`out/`) — extract and serve with any static file server |
 
 Desktop installers (Tauri: `.dmg`, `.exe`, `.AppImage`, `.deb`) are not yet
 published by CI — build them locally with `pnpm tauri build` in
@@ -22,10 +23,10 @@ published by CI — build them locally with `pnpm tauri build` in
 
 ```sh
 # Download the latest static export
-curl -fLO https://github.com/hieudoanm/disco/releases/latest/download/disco-web.tar.gz
+curl -fLO https://github.com/hieudoanm/companion.duolingo.com/releases/latest/download/duolingo-companion-web.tar.gz
 
 # Extract and serve
-tar xzf disco-web.tar.gz
+tar xzf duolingo-companion-web.tar.gz
 cd out
 npx serve .
 ```
@@ -33,8 +34,8 @@ npx serve .
 Or build from source:
 
 ```sh
-git clone https://github.com/hieudoanm/disco
-cd disco
+git clone https://github.com/hieudoanm/companion.duolingo.com
+cd duolingo-companion
 pnpm install
 pnpm build          # → packages/landing/out/
 pnpm tauri build    # desktop installers (not published by CI)
@@ -52,10 +53,10 @@ pnpm dev            # web app on :3000
 
 ## Documentation
 
-- [README](https://github.com/hieudoanm/disco#readme)
-- [Site](https://hieudoanm.github.io/disco/)
-- [Design docs](https://github.com/hieudoanm/disco/tree/master/docs) — numbered
-  spec docs (`00-overview` … `12-operations`)
+- [README](https://github.com/hieudoanm/companion.duolingo.com#readme)
+- [Site](https://hieudoanm.github.io/companion.duolingo.com/)
+- [Design docs](https://github.com/hieudoanm/companion.duolingo.com/tree/master/docs)
+  — numbered spec docs (`00-overview` … `12-operations`)
 
 ## Contributing
 

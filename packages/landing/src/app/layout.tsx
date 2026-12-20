@@ -7,13 +7,13 @@ import { Header } from '@/components/organisms/Header';
 import { FC, ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  title: 'Disco',
+  title: 'Duolingo Companion',
   description: 'Learn languages — vocabulary, dictionary and sign language',
-  metadataBase: new URL('https://hieudoanm.github.io/disco/'),
+  metadataBase: new URL('https://hieudoanm.github.io/companion.duolingo.com/'),
   openGraph: {
     type: 'website',
-    siteName: 'Disco',
-    url: 'https://hieudoanm.github.io/disco/',
+    siteName: 'Duolingo Companion',
+    url: 'https://hieudoanm.github.io/companion.duolingo.com/',
     title: 'Learn by playing',
     description:
       'Vocabulary, economics, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: '/og/og.png',
         width: 1200,
         height: 630,
-        alt: 'Disco — Learn by playing',
+        alt: 'Duolingo Companion — Learn by playing',
       },
     ],
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'Disco',
+    title: 'Duolingo Companion',
   },
 };
 
@@ -48,7 +48,7 @@ export const viewport: Viewport = {
 };
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
-  <html lang="en" data-theme="disco-light">
+  <html lang="en" data-theme="duolingo-light">
     <head>
       <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
     </head>

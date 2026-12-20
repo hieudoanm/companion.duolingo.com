@@ -2,12 +2,12 @@
 
 @plugin 'daisyui' {
   themes:
-    disco-light --default,
-    disco-dark;
+    duolingo-light --default,
+    duolingo-dark;
 }
 
 @plugin 'daisyui/theme' {
-  name: 'disco-light';
+  name: 'duolingo-light';
   default: true;
   prefersdark: false;
   color-scheme: 'light';
@@ -42,7 +42,7 @@
 }
 
 @plugin 'daisyui/theme' {
-  name: 'disco-dark';
+  name: 'duolingo-dark';
   default: false;
   prefersdark: true;
   color-scheme: 'dark';

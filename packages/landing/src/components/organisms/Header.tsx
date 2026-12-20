@@ -8,10 +8,10 @@ import { PUBLIC_BASE } from '@/lib/publicPaths';
 
 const NAV_LINKS = [{ href: '/games', label: 'Games' }] as const;
 
-const APP_NAME: string = 'Disco';
-const THEME_KEY: string = 'disco-theme';
-const THEME_DARK: string = 'disco-dark';
-const THEME_LIGHT: string = 'disco-light';
+const APP_NAME: string = 'Duolingo Companion';
+const THEME_KEY: string = 'duolingo-theme';
+const THEME_DARK: string = 'duolingo-dark';
+const THEME_LIGHT: string = 'duolingo-light';
 
 const getInitialTheme = (): string => {
   if (typeof window === 'undefined') return THEME_DARK;

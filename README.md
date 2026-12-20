@@ -1,11 +1,11 @@
-# disco
+# duolingo-companion
 
-[![CI](https://github.com/hieudoanm/disco/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/disco/actions/workflows/ci.yaml)
+[![CI](https://github.com/hieudoanm/companion.duolingo.com/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/companion.duolingo.com/actions/workflows/ci.yaml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 > "I Learn" — Duolingo-style language learning as a hybrid web/desktop app.
 
-Disco bundles language-learning tools in one offline-first app:
+Duolingo Companion bundles language-learning tools in one offline-first app:
 
 | Feature        | What it does                                                                        |
 | -------------- | ----------------------------------------------------------------------------------- |
@@ -20,7 +20,8 @@ A shared gamification layer tracks XP and daily streaks in IndexedDB.
 ## Tech stack
 
 - Next.js 16 (App Router, static export) + React 19 + TypeScript strict
-- Tailwind CSS 4 with DaisyUI 5 custom themes (`disco-light` / `disco-dark`)
+- Tailwind CSS 4 with DaisyUI 5 custom themes (`duolingo-light` /
+  `duolingo-dark`)
 - TanStack Query, IndexedDB (`idb`), ONNX Runtime Web + MediaPipe Hands
 - Tauri 2 desktop shell (updater, dialog, notification plugins)
 
@@ -34,11 +35,11 @@ pnpm test             # Vitest unit tests
 pnpm test:e2e         # Playwright (from packages/landing)
 ```
 
-Desktop app: `pnpm --filter @disco/landing tauri dev|build`, or
+Desktop app: `pnpm --filter @duolingo-companion/landing tauri dev|build`, or
 `./scripts/install-local.sh` to build installers from source /
 `./scripts/install.sh` to fetch the latest release.
 
-Deployed web export: <https://hieudoanm.github.io/disco/>
+Deployed web export: <https://hieudoanm.github.io/companion.duolingo.com/>
 
 See [`docs/`](./docs/) for the spec docs and [`AGENTS.md`](./AGENTS.md) for repo
 conventions.

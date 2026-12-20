@@ -1,4 +1,4 @@
-const CACHE_NAME = 'disco-v1';
+const CACHE_NAME = 'duolingo-companion-v1';
 
 const STATIC_ASSETS = [
   '/',

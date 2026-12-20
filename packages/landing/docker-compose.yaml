@@ -1,15 +1,15 @@
-# disco - Docker Compose
+# duolingo-companion - Docker Compose
 # Serve the static export with nginx in a container. Runs the same image as
 # the Dockerfile in this directory:
 #   docker compose up -d
 #   open http://localhost:8080
 
 services:
-  disco:
+  duolingo-companion:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: disco
+    container_name: duolingo-companion
     restart: always
     ports:
       - '8080:8080'

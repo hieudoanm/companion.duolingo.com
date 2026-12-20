@@ -38,14 +38,14 @@ describe('RootLayout', () => {
     );
     expect(document.documentElement).toHaveAttribute(
       'data-theme',
-      'disco-dark'
+      'duolingo-dark'
     );
   });
 });
 
 describe('metadata', () => {
   it('has correct title', () => {
-    expect(metadata.title).toBe('Disco');
+    expect(metadata.title).toBe('Duolingo Companion');
   });
 
   it('has manifest', () => {
@@ -55,7 +55,7 @@ describe('metadata', () => {
   it('has appleWebApp config', () => {
     const app = metadata.appleWebApp as { capable: boolean; title: string };
     expect(app.capable).toBe(true);
-    expect(app.title).toBe('Disco');
+    expect(app.title).toBe('Duolingo Companion');
   });
 });
 

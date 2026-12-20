@@ -1,6 +1,6 @@
 # assets
 
-Canonical branding sources for disco.
+Canonical branding sources for duolingo-companion.
 
 ## Layout
 
@@ -17,7 +17,7 @@ assets/
 
 - `logo-mark-{light,dark}.svg` — 256×256 app mark (rounded blue tile + wordmark
   cut-out), used in docs and marketing.
-- `logo-text-{light,dark}.svg` — 528×256 lockup (mark + "DISCO" wordmark).
+- `logo-text-{light,dark}.svg` — 528×256 lockup (mark + "DUOLINGO" wordmark).
 - `og.svg` — 1200×630 Open Graph card; synced to `public/og/`.
 - `icon.svg` — 192×192 PWA/Tauri icon; synced to `public/icons/` and used for
   `favicon.ico`.
@@ -38,7 +38,7 @@ assets/sync-assets.sh    # copies SVGs into public/, renders og.png, icon PNGs,
 
 - SVGs are the source of truth; PNGs under `branding/png/` and
   `packages/landing/public/` are generated — never edit them by hand.
-- Palette: DISCO blue `#2563EB` tile, white mark strokes; light/dark variants
-  differ only in wordmark colour.
-- `og.svg` is 1280×630 viewBox rendered at 1200×630; keep text inside the
-  safe margins.
+- Palette: Duolingo Companion blue `#2563EB` tile, white mark strokes;
+  light/dark variants differ only in wordmark colour.
+- `og.svg` is 1280×630 viewBox rendered at 1200×630; keep text inside the safe
+  margins.

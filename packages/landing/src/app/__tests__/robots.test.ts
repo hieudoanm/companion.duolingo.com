@@ -12,7 +12,7 @@ describe('robots', () => {
   it('returns sitemap URL', () => {
     const result = robots();
     expect(result.sitemap).toBe(
-      'https://hieudoanm.github.io/disco/sitemap.xml'
+      'https://hieudoanm.github.io/companion.duolingo.com/sitemap.xml'
     );
   });
 });

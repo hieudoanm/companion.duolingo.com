@@ -65,10 +65,11 @@ Three layers, kept deliberately separate:
 
 ## Theming
 
-- Two custom DaisyUI v5 themes in `themes.css`: `disco` (light, default) and
-  `disco-dark`
-- `<html data-theme="disco">` server-rendered; an inline script in `layout.tsx`
-  reads `localStorage['disco:theme']` before first paint to avoid FOUC
+- Two custom DaisyUI v5 themes in `themes.css`: `duolingo-companion` (light,
+  default) and `duolingo-dark`
+- `<html data-theme="duolingo-companion">` server-rendered; an inline script in
+  `layout.tsx` reads `localStorage['duolingo:theme']` before first paint to
+  avoid FOUC
 - `useTheme` toggles between the two values and persists
 
 ## Static Assets & Base Path
@@ -80,7 +81,8 @@ runtime. URLs come from `src/lib/publicPaths.ts`, which prefixes
 Next's `basePath`). Consequences:
 
 - Dev/Tauri builds: empty prefix → `/data/words.json`
-- Web deploy (`scripts/post-build.sh`): `/downloads/disco/data/words.json`
+- Web deploy (`scripts/post-build.sh`):
+  `/downloads/companion.duolingo.com/data/words.json`
 
 ## Music Game
 

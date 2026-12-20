@@ -1,8 +1,8 @@
 {
-  "name": "@disco/workspace",
+  "name": "@duolingo-companion/workspace",
   "version": "0.1.0",
   "private": true,
-  "description": "disco — I Learn: language learning app (web + Tauri desktop)",
+  "description": "duolingo-companion — I Learn: language learning app (web + Tauri desktop)",
   "license": "MIT",
   "author": {
     "name": "hieudoanm",

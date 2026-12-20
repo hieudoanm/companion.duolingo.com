@@ -1,14 +1,14 @@
 # syntax=docker/dockerfile:1
 
 # =============================================================================
-# disco - Disco
+# duolingo-companion - Duolingo Companion
 #
 # The web build is a Next.js static export (`output: 'export'`, produced into
 # `out/`). It has no Node server, so the production image simply serves the
 # export with an unprivileged nginx. Build from the package directory:
 #
-#   docker build -t disco .
-#   docker run --rm -p 8080:8080 disco
+#   docker build -t duolingo-companion .
+#   docker run --rm -p 8080:8080 duolingo-companion
 #
 # Multi-stage: base (node) -> deps (install) -> builder (static export) ->
 # runner (unprivileged nginx).
@@ -43,9 +43,9 @@ RUN pnpm build
 # Serve the static `out/` export with an unprivileged, non-root nginx
 # (listens on 8080). 1.27.4 pin avoids a 1.27.5 /run/nginx.pid regression.
 FROM nginxinc/nginx-unprivileged:${NGINX_VERSION}-alpine
-LABEL org.opencontainers.image.title="disco"
-LABEL org.opencontainers.image.description="Disco"
-LABEL org.opencontainers.image.source="https://github.com/hieudoanm/disco"
+LABEL org.opencontainers.image.title="duolingo-companion"
+LABEL org.opencontainers.image.description="Duolingo Companion"
+LABEL org.opencontainers.image.source="https://github.com/hieudoanm/companion.duolingo.com"
 COPY --from=builder /app/out/ /usr/share/nginx/html/
 EXPOSE 8080
 HEALTHCHECK CMD wget -q -O - http://127.0.0.1:8080/ >/dev/null || exit 1

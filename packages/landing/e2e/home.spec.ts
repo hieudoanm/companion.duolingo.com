@@ -4,7 +4,7 @@ import path from 'path';
 test('page has correct title', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page).toHaveTitle('Disco');
+  await expect(page).toHaveTitle('Duolingo Companion');
 });
 
 test('home shows the marketing hero', async ({ page }) => {
@@ -21,7 +21,9 @@ test('home shows the marketing hero', async ({ page }) => {
 test('games hub lists all course cards', async ({ page }) => {
   await page.goto('/games/');
 
-  await expect(page.getByRole('heading', { name: 'Disco' })).toBeVisible();
+  await expect(
+    page.getByRole('heading', { name: 'Duolingo Companion' })
+  ).toBeVisible();
   for (const slug of [
     'languages',
     'music',
@@ -57,7 +59,7 @@ test('language hub flow completes from the games hub', async ({ page }) => {
   await page.getByTestId('theme-toggle').click();
   const theme = await page.locator('html').getAttribute('data-theme');
   expect(theme).not.toBe(initial);
-  expect(['disco-dark', 'disco-light']).toContain(theme);
+  expect(['duolingo-dark', 'duolingo-light']).toContain(theme);
 });
 
 test('dictionary looks up a word', async ({ page }) => {

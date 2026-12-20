@@ -1,23 +1,23 @@
 {
-  "name": "@disco/landing",
+  "name": "@duolingo-companion/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "disco — language learning web app (Next.js static export + Tauri shell)",
+  "description": "duolingo-companion — language learning web app (Next.js static export + Tauri shell)",
   "keywords": [
-    "disco",
+    "duolingo-companion",
     "education",
     "languages",
     "dictionary",
     "sign-language",
     "learning"
   ],
-  "homepage": "https://github.com/hieudoanm/disco/releases/tag/latest",
+  "homepage": "https://github.com/hieudoanm/companion.duolingo.com/releases/tag/latest",
   "bugs": {
-    "url": "https://github.com/hieudoanm/disco/issues"
+    "url": "https://github.com/hieudoanm/companion.duolingo.com/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/hieudoanm/disco.git"
+    "url": "git+ssh://git@github.com/hieudoanm/companion.duolingo.com.git"
   },
   "license": "MIT",
   "author": {

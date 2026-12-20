@@ -1,3 +1,3 @@
 # 09 — Testing Strategy
 
-Test layers, fixtures, and acceptance criteria for Education Disco.
+Test layers, fixtures, and acceptance criteria for Education Duolingo Companion.

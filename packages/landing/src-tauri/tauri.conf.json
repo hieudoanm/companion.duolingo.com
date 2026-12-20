@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/tauri-apps/tauri/dev/crates/tauri-cli/schema.json",
-  "productName": "Disco",
+  "productName": "Duolingo Companion",
   "version": "0.0.1",
-  "identifier": "io.github.hieudoanm.disco",
+  "identifier": "io.github.hieudoanm.companion.duolingo.com",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:3000",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Disco",
+        "title": "Duolingo Companion",
         "width": 1200,
         "height": 800,
         "minWidth": 800,
@@ -29,7 +29,7 @@
   "plugins": {
     "updater": {
       "endpoints": [
-        "https://github.com/hieudoanm/disco/releases/latest/download/latest.json"
+        "https://github.com/hieudoanm/companion.duolingo.com/releases/latest/download/latest.json"
       ],
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEM3MTMzNDMxMjlCRjVCMDkKUlFXSjc4cE1UUXh4MEU1bWZhd1lEUFE2ajRiOUl5SlJjNGFIcFlVckV6OTRycStEdFAzYnhsTw==",
       "windows": {

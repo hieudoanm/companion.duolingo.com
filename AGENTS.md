@@ -1,4 +1,4 @@
-# AGENTS.md — disco
+# AGENTS.md — duolingo-companion
 
 "I Learn" — a Duolingo-style language learning app: vocabulary flashcards,
 dictionary, sign-language recognition and an ear-training music game. Next.js
@@ -8,7 +8,7 @@ for desktop.
 ## Structure
 
 ```text
-disco/
+duolingo-companion/
 ├── packages/
 │   └── landing/          # the app — Next.js static export + Tauri shell
 │       ├── src/          # app/ routes (marketing home + games/), components/, games/
@@ -37,9 +37,9 @@ pnpm format         # prettier --write
 App specifics (`packages/landing`):
 
 ```bash
-pnpm --filter @disco/landing test:e2e   # Playwright
-pnpm --filter @disco/landing tauri dev  # desktop shell
-pnpm --filter @disco/landing tauri build
+pnpm --filter @duolingo-companion/landing test:e2e   # Playwright
+pnpm --filter @duolingo-companion/landing tauri dev  # desktop shell
+pnpm --filter @duolingo-companion/landing tauri build
 ./scripts/install-local.sh              # build web export + desktop bundle
 ./scripts/install.sh                    # download latest release installer
 ```
@@ -48,15 +48,15 @@ pnpm --filter @disco/landing tauri build
 
 - Arrow functions for all function declarations and component exports; `FC` type
   for components; `@/*` path aliases.
-- DaisyUI component classes; themes `disco-dark` (default) / `disco-light` via
-  `data-theme`, persisted in `localStorage['disco:theme']`.
+- DaisyUI component classes; themes `duolingo-dark` (default) / `duolingo-light`
+  via `data-theme`, persisted in `localStorage['duolingo:theme']`.
 - Each game is a self-contained folder under `src/games/`: `index.tsx` (UI) and
   `utils.ts` (pure logic); stateful games also split `use<Name>.ts` +
   `constants.ts`.
 - Progress (XP + streak) lives in IndexedDB via `src/lib/progress.ts`; scoring
   is pure (`applyActivity`).
 - Static assets are fetched at runtime through `src/lib/publicPaths.ts`, which
-  respects `BASE_PATH` (GitHub Pages project site → `/disco`).
+  respects `BASE_PATH` (GitHub Pages project site → `/duolingo-companion`).
 - `console.*` stripped in production via `compiler.removeConsole`.
 - Shared repo conventions: Conventional Commits (commitlint), lint-staged +
   Prettier on commit, Renovate with pinned ranges.
@@ -64,8 +64,8 @@ pnpm --filter @disco/landing tauri build
 ## CI
 
 - `.github/workflows/ci.yaml` — `Landing - Build` (typecheck/lint/vitest with
-  coverage thresholds, `next build` with `BASE_PATH=/disco`, Playwright e2e) and
-  `Landing - Deploy` to GitHub Pages on `master`.
+  coverage thresholds, `next build` with `BASE_PATH=/companion.duolingo.com`,
+  Playwright e2e) and `Landing - Deploy` to GitHub Pages on `master`.
 - No release job — desktop installers are not built by CI; `pnpm tauri build`
   locally.
 

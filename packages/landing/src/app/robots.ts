@@ -9,7 +9,7 @@ const robots = (): MetadataRoute.Robots => ({
       allow: '/',
     },
   ],
-  sitemap: 'https://hieudoanm.github.io/disco/sitemap.xml',
+  sitemap: 'https://hieudoanm.github.io/companion.duolingo.com/sitemap.xml',
 });
 
 export default robots;

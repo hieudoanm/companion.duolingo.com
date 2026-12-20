@@ -1,4 +1,4 @@
-# Disco
+# Duolingo Companion
 
 > Duolingo-style language learning — vocabulary, dictionary, sign-language
 > recognition, and music. Run vocabulary drills, look up words, learn ASL, or
@@ -9,7 +9,7 @@
 ![macOS](https://img.shields.io/badge/macOS-13%2B-lightgrey)
 ![Windows](https://img.shields.io/badge/Windows-10%2B-blue)
 
-![disco screenshot](https://raw.githubusercontent.com/hieudoanm/hieudoanm.github.io/refs/heads/master/packages/app/hybrid/shopping/store/public/screenshots/disco/home.png)
+![duolingo-companion screenshot](https://raw.githubusercontent.com/hieudoanm/hieudoanm.github.io/refs/heads/master/packages/app/hybrid/shopping/store/public/screenshots/companion.duolingo.com/home.png)
 
 ---
 
@@ -38,21 +38,21 @@ Pick the file that matches your platform.
 | 8   | Windows  |        | x64          | 10.+         | [Download `.exe`][download-exe]            | Portable         |
 
 [download-apk]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.apk
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.apk
 [download-aab]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.aab
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.aab
 [download-app-image]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.AppImage
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.AppImage
 [download-deb]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.deb
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.deb
 [download-rpm]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.rpm
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.rpm
 [download-dmg]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.dmg
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.dmg
 [download-msi]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.msi
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.msi
 [download-exe]:
-  https://github.com/hieudoanm/disco/releases/download/latest/disco.exe
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/duolingo-companion.exe
 
 ¹ The `.aab` bundle is used when submitting to the Google Play Store; install
 the `.apk` directly on devices instead. ² The `.dmg` is built for Apple Silicon
@@ -65,15 +65,15 @@ the `.apk` directly on devices instead. ² The `.dmg` is built for Apple Silicon
 > [SHA256SUMS.txt][checksums].
 
 [checksums]:
-  https://github.com/hieudoanm/disco/releases/download/latest/SHA256SUMS.txt
+  https://github.com/hieudoanm/companion.duolingo.com/releases/download/latest/SHA256SUMS.txt
 
 ### Build from Source
 
 Prefer to build it yourself? Clone, install, and build in three steps:
 
 ```bash
-git clone https://github.com/hieudoanm/disco.git
-cd packages/app/hybrid/education/disco
+git clone https://github.com/hieudoanm/companion.duolingo.com.git
+cd packages/app/hybrid/education/duolingo-companion
 pnpm install
 pnpm tauri build
 ```
@@ -103,11 +103,11 @@ Learn words, look them up, and recognise signs — all in one app.
 ### 🔨 Project Foundation
 
 - Monorepo scaffold following the `psychology` app conventions
-  (`packages/app/hybrid/education/disco`)
+  (`packages/app/hybrid/education/duolingo-companion`)
 - Next.js static export validated against Tauri's `dist` expectations
 - Tauri desktop shell boots and loads the exported Next.js build
-- Shared design system: DaisyUI `disco` theme (light default) with `disco-dark`
-  toggle, base layout, navigation shell
+- Shared design system: DaisyUI `duolingo-companion` theme (light default) with
+  `duolingo-dark` toggle, base layout, navigation shell
 - CI: lint, typecheck, build web export, build Tauri desktop artifact
 - Unit test coverage thresholds enforced at 80% global
 
@@ -171,8 +171,8 @@ Learn words, look them up, and recognise signs — all in one app.
 
 - **macOS:** Right-click the `.dmg` → "Open" to bypass Gatekeeper, then drag the
   app to your Applications folder.
-- **Linux (AppImage):** `chmod +x disco.AppImage` then run it — no install
-  needed.
+- **Linux (AppImage):** `chmod +x duolingo-companion.AppImage` then run it — no
+  install needed.
 - **Windows:** SmartScreen may flag the `.msi` — click "More info" → "Run
   anyway".
 - **Android:** Play Protect may warn about the `.apk` — tap "Install anyway".
@@ -192,7 +192,7 @@ See [LICENSE](LICENSE).
 
 # Packaging
 
-Disco ships as a Tauri 2 desktop app and a static web export.
+Duolingo Companion ships as a Tauri 2 desktop app and a static web export.
 
 ## Desktop (Tauri)
 
@@ -201,8 +201,8 @@ pnpm build          # static export to out/
 pnpm tauri build    # platform bundles into src-tauri/target/release/bundle/
 ```
 
-CI (`.github/workflows/ci-app-hybrid-education-disco.yaml`) builds every
-platform on pushes touching this app:
+CI (`.github/workflows/ci-app-hybrid-education-duolingo-companion.yaml`) builds
+every platform on pushes touching this app:
 
 | Platform | Artifacts           |
 | -------- | ------------------- |
@@ -211,15 +211,15 @@ platform on pushes touching this app:
 | macOS    | `.dmg` (aarch64)    |
 | Windows  | `.msi` (x64)        |
 
-Artifacts attach to the `latest` release tag with
-versions stripped from filenames; `SHA256SUMS.txt` accompanies them.
+Artifacts attach to the `latest` release tag with versions stripped from
+filenames; `SHA256SUMS.txt` accompanies them.
 
 ## Updater
 
 `tauri.conf.json` points the updater plugin at the rolling release:
 
 ```
-https://github.com/hieudoanm/disco/releases/latest/download/latest.json
+https://github.com/hieudoanm/companion.duolingo.com/releases/latest/download/latest.json
 ```
 
 Releases must be signed with the key whose public half is embedded in
@@ -229,7 +229,8 @@ Releases must be signed with the key whose public half is embedded in
 
 The site's root post-build script rebuilds each hybrid app with
 `BASE_PATH=/downloads/<slug>` and copies `out/` to `docs/downloads/<slug>/`. For
-disco this yields <https://hieudoanm.github.io/downloads/disco/>.
+duolingo-companion this yields
+<https://hieudoanm.github.io/downloads/companion.duolingo.com/>.
 
 Because of the base path:
 

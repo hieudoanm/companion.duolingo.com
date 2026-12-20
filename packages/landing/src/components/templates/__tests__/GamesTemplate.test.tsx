@@ -14,8 +14,12 @@ const ITEMS = [
 
 describe('GamesTemplate', () => {
   it('renders title, subtitle and cards', () => {
-    render(<GamesTemplate title="Disco" subtitle="desc" items={ITEMS} />);
-    expect(screen.getByRole('heading', { name: 'Disco' })).toBeInTheDocument();
+    render(
+      <GamesTemplate title="Duolingo Companion" subtitle="desc" items={ITEMS} />
+    );
+    expect(
+      screen.getByRole('heading', { name: 'Duolingo Companion' })
+    ).toBeInTheDocument();
     expect(screen.getByText('desc')).toBeInTheDocument();
     expect(screen.getByTestId('tool-card-languages')).toBeInTheDocument();
   });
@@ -23,7 +27,7 @@ describe('GamesTemplate', () => {
   it('renders a custom testId when provided', () => {
     render(
       <GamesTemplate
-        title="Disco"
+        title="Duolingo Companion"
         subtitle="desc"
         items={[{ ...ITEMS[0], testId: 'card-custom' }]}
       />
@@ -34,7 +38,7 @@ describe('GamesTemplate', () => {
   it('renders group headings when items have a group', () => {
     render(
       <GamesTemplate
-        title="Disco"
+        title="Duolingo Companion"
         subtitle="desc"
         items={[
           { ...ITEMS[0], group: 'Humanities' },
@@ -57,12 +61,16 @@ describe('GamesTemplate', () => {
   });
 
   it('omits the group heading when no group is set', () => {
-    render(<GamesTemplate title="Disco" subtitle="desc" items={ITEMS} />);
+    render(
+      <GamesTemplate title="Duolingo Companion" subtitle="desc" items={ITEMS} />
+    );
     expect(screen.queryAllByRole('heading', { level: 2 })).toHaveLength(0);
   });
 
   it('hides the search input when not searchable', () => {
-    render(<GamesTemplate title="Disco" subtitle="desc" items={ITEMS} />);
+    render(
+      <GamesTemplate title="Duolingo Companion" subtitle="desc" items={ITEMS} />
+    );
     expect(screen.queryByTestId('games-search')).not.toBeInTheDocument();
   });
 
@@ -70,7 +78,7 @@ describe('GamesTemplate', () => {
     const user = userEvent.setup();
     render(
       <GamesTemplate
-        title="Disco"
+        title="Duolingo Companion"
         subtitle="desc"
         items={[
           { ...ITEMS[0], group: 'Humanities' },
@@ -98,7 +106,12 @@ describe('GamesTemplate', () => {
   it('shows a message when no items match the search', async () => {
     const user = userEvent.setup();
     render(
-      <GamesTemplate title="Disco" subtitle="desc" items={ITEMS} searchable />
+      <GamesTemplate
+        title="Duolingo Companion"
+        subtitle="desc"
+        items={ITEMS}
+        searchable
+      />
     );
     await user.type(screen.getByTestId('games-search'), 'zzz');
     expect(screen.getByText('No games match your search.')).toBeInTheDocument();

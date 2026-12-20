@@ -1,3 +1,4 @@
 # 06 — API Specification
 
-REST contract, status codes, and error envelope for Education Disco.
+REST contract, status codes, and error envelope for Education Duolingo
+Companion.

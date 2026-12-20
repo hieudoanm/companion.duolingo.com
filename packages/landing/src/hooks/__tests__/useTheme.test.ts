@@ -9,7 +9,7 @@ describe('useTheme', () => {
 
   it('defaults to the dark theme', () => {
     const { result } = renderHook(() => useTheme());
-    expect(result.current.theme).toBe('disco-dark');
+    expect(result.current.theme).toBe('duolingo-dark');
   });
 
   it('applies theme to document and toggles to light', () => {
@@ -19,9 +19,9 @@ describe('useTheme', () => {
       result.current.toggleTheme();
     });
 
-    expect(result.current.theme).toBe('disco-light');
-    expect(document.documentElement.dataset.theme).toBe('disco-light');
-    expect(localStorage.getItem('disco:theme')).toBe('disco-light');
+    expect(result.current.theme).toBe('duolingo-light');
+    expect(document.documentElement.dataset.theme).toBe('duolingo-light');
+    expect(localStorage.getItem('duolingo:theme')).toBe('duolingo-light');
   });
 
   it('toggles back to dark', () => {
@@ -32,17 +32,17 @@ describe('useTheme', () => {
     act(() => {
       result.current.toggleTheme();
     });
-    expect(result.current.theme).toBe('disco-dark');
-    expect(localStorage.getItem('disco:theme')).toBe('disco-dark');
+    expect(result.current.theme).toBe('duolingo-dark');
+    expect(localStorage.getItem('duolingo:theme')).toBe('duolingo-dark');
   });
 
   it('restores stored theme on mount', async () => {
-    localStorage.setItem('disco:theme', 'disco-light');
+    localStorage.setItem('duolingo:theme', 'duolingo-light');
     const { result } = renderHook(() => useTheme());
     await act(async () => {
       await Promise.resolve();
     });
-    expect(result.current.theme).toBe('disco-light');
-    expect(document.documentElement.dataset.theme).toBe('disco-light');
+    expect(result.current.theme).toBe('duolingo-light');
+    expect(document.documentElement.dataset.theme).toBe('duolingo-light');
   });
 });

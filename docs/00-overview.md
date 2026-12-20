@@ -1,3 +1,3 @@
 # 00 — Overview
 
-Product vision and scope for Education Disco.
+Product vision and scope for Education Duolingo Companion.
