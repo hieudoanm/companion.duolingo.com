@@ -120,7 +120,9 @@ jobs:
 
   desktop-rust:
     name: Desktop - Rust
-    runs-on: ubuntu-latest
+    # macOS runner: Tauri's Linux backend needs webkit2gtk/GTK system deps;
+    # fmt/clippy/check only need the host toolchain on macOS.
+    runs-on: macos-latest
     defaults:
       run:
         working-directory: packages/apps/mobile/tauri/src-tauri
