@@ -63,7 +63,7 @@ jobs:
         run: pnpm --filter @duolingo-companion/landing lint
 
       - name: Test
-        run: pnpm --filter @duolingo-companion/landing test
+        run: pnpm --filter @duolingo-companion/landing test:coverage
 
       # BASE_PATH=/companion.duolingo.com matches the GitHub Pages project-site URL.
       - name: Build landing (Next.js static export)
