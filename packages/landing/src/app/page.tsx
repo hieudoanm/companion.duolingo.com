@@ -14,6 +14,7 @@ import {
   PiMusicNote,
   PiShieldCheck,
 } from 'react-icons/pi';
+import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -194,7 +195,9 @@ const HomePage: NextPage = () => (
           ))}
         </dl>
       </div>
-      <FlashcardCard />
+      <Reveal mode="animate" duration={0.55} delay={0.15} y={24}>
+        <FlashcardCard />
+      </Reveal>
     </section>
 
     <section className="bg-base-200 py-20">

@@ -2,7 +2,7 @@
   "name": "@duolingo-companion/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "Duolingo Companion — marketing site (Next.js static export → GitHub Pages)",
+  "description": "Duolingo Companion \u2014 marketing site (Next.js static export \u2192 GitHub Pages)",
   "keywords": [
     "duolingo-companion",
     "education",
@@ -44,6 +44,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
+    "motion": "15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
