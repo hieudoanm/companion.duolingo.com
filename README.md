@@ -17,6 +17,14 @@ Duolingo Companion bundles language-learning tools in one offline-first app:
 
 A shared gamification layer tracks XP and daily streaks in IndexedDB.
 
+## Screenshots
+
+![Games](packages/landing/screenshots/01-games.png)
+
+|                                                      |     |
+| ---------------------------------------------------- | --- |
+| ![Landing](packages/landing/screenshots/00-home.png) |     |
+
 ## Tech stack
 
 - Next.js 16 (App Router, static export) + React 19 + TypeScript strict
