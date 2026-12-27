@@ -1,18 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
 
-const markdownRaw = {
-  name: 'markdown-raw',
-  transform(code: string, id: string) {
-    if (id.endsWith('.md')) {
-      return { code: `export default ${JSON.stringify(code)};`, map: null };
-    }
-    return null;
-  },
-};
-
 export default defineConfig({
-  plugins: [markdownRaw],
   test: {
     environment: 'jsdom',
     globals: true,
@@ -21,12 +10,14 @@ export default defineConfig({
     exclude: ['e2e/**', '**/node_modules/**'],
     coverage: {
       provider: 'v8',
-      reporter: ['text', 'lcov', 'json-summary'],
+      reporter: ['text', 'json', 'html'],
       include: ['src/**/*.{ts,tsx}'],
       exclude: [
-        'src/**/*.d.ts',
-        'src/**/__tests__/**',
         'src/**/*.test.{ts,tsx}',
+        'src/**/*.d.ts',
+        'src/test-stubs/**',
+        'src/test-utils/**',
+        'src/**/__tests__/**',
       ],
       thresholds: {
         statements: 80,
@@ -38,6 +29,9 @@ export default defineConfig({
   },
   resolve: {
     alias: {
+      'next/font/google': fileURLToPath(
+        new URL('./src/test-stubs/next-font-google.ts', import.meta.url)
+      ),
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
