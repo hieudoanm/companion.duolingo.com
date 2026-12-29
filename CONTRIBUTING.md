@@ -16,7 +16,7 @@ pnpm dev          # web app on http://localhost:3000
 
 ## Layout
 
-- `packages/apps/mobile/tauri/` — the app: Next.js 16 static export + Tauri 2
+- `packages/apps/cross/tauri/` — the app: Next.js 16 static export + Tauri 2
   shell (`src-tauri/`), Vitest unit tests, Playwright e2e.
 - `packages/landing/` — marketing site → GitHub Pages.
 - `docs/` — numbered spec docs (requirements → operations).

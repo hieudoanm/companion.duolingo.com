@@ -1,5 +1,5 @@
 {
-  "name": "@duolingo-companion/mobile",
+  "name": "@duolingo-companion/tauri",
   "version": "0.0.1",
   "private": true,
   "description": "Duolingo Companion \u2014 Tauri desktop app (Next.js static export + Rust shell)",

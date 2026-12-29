@@ -1,4 +1,4 @@
-name: CI / Desktop
+name: CI / Cross Tauri
 
 permissions:
   contents: read
@@ -7,8 +7,8 @@ on:
   push:
     branches: ['master']
     paths:
-      - 'packages/apps/mobile/tauri/**'
-      - '.github/workflows/ci-desktop.yaml'
+      - 'packages/apps/cross/tauri/**'
+      - '.github/workflows/ci-cross-tauri.yaml'
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'
       - 'turbo.json'
@@ -17,8 +17,8 @@ on:
       - 'scripts/**'
   pull_request:
     paths:
-      - 'packages/apps/mobile/tauri/**'
-      - '.github/workflows/ci-desktop.yaml'
+      - 'packages/apps/cross/tauri/**'
+      - '.github/workflows/ci-cross-tauri.yaml'
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'
       - 'turbo.json'
@@ -29,8 +29,8 @@ on:
 
 concurrency:
   group:
-    ci-desktop-${{ github.workflow }}-${{ github.event.pull_request.number ||
-    github.ref }}
+    ci-cross-tauri-${{ github.workflow }}-${{ github.event.pull_request.number
+    || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -50,26 +50,26 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Typecheck
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm typecheck
 
       - name: Lint
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm lint
 
       - name: Test
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm test:coverage
 
       - name: Build web export
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm build
 
       - name: Upload web export artifact
         uses: actions/upload-artifact@v7.0.2
         with:
           name: web-export
-          path: packages/apps/mobile/tauri/out
+          path: packages/apps/cross/tauri/out
           if-no-files-found: error
           retention-days: 7
 
@@ -89,11 +89,11 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Install Playwright browsers
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm exec playwright install --with-deps chromium
 
       - name: Run e2e tests
-        working-directory: packages/apps/mobile/tauri
+        working-directory: packages/apps/cross/tauri
         run: pnpm run test:e2e
 
       - name: Upload Playwright report
@@ -101,7 +101,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: playwright-report
-          path: packages/apps/mobile/tauri/playwright-report
+          path: packages/apps/cross/tauri/playwright-report
           retention-days: 7
 
   desktop-rust:
@@ -109,7 +109,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: packages/apps/mobile/tauri/src-tauri
+        working-directory: packages/apps/cross/tauri/src-tauri
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1

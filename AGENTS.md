@@ -11,7 +11,7 @@ for desktop.
 duolingo-companion/
 ├── packages/
 │   ├── landing/          # marketing site — Next.js static export → GitHub Pages
-│   └── apps/mobile/tauri/  # the app — Next.js static export + Tauri 2 shell
+│   └── apps/cross/tauri/  # the app — Next.js static export + Tauri 2 shell
 │       ├── src/          # app/ routes (/ + games/), components/, games/
 │       ├── src-tauri/    # Tauri 2 shell (updater, dialog, notification)
 │       ├── public/       # manifest, sw.js, icons, data/, models/, audio/
@@ -35,13 +35,13 @@ pnpm test           # vitest (serialised)
 pnpm format         # prettier --write
 ```
 
-App specifics (`packages/apps/mobile/tauri`, `@duolingo-companion/mobile`):
+App specifics (`packages/apps/cross/tauri`, `@duolingo-companion/tauri`):
 
 ```bash
-pnpm --filter @duolingo-companion/mobile dev         # web app on :3100
-pnpm --filter @duolingo-companion/mobile test:e2e   # Playwright
-pnpm --filter @duolingo-companion/mobile tauri dev  # desktop shell
-pnpm --filter @duolingo-companion/mobile tauri build
+pnpm --filter @duolingo-companion/tauri dev         # web app on :3100
+pnpm --filter @duolingo-companion/tauri test:e2e   # Playwright
+pnpm --filter @duolingo-companion/tauri tauri dev  # desktop shell
+pnpm --filter @duolingo-companion/tauri tauri build
 ./scripts/install-local.sh              # build web export + desktop bundle
 ./scripts/install.sh                    # download latest release installer
 ```

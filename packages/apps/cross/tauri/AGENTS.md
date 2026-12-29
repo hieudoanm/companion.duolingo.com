@@ -1,4 +1,4 @@
-# AGENTS.md — packages/apps/mobile/tauri
+# AGENTS.md — packages/apps/cross/tauri
 
 Duolingo-style learning app: vocabulary, dictionary, sign-language recognition,
 music and per-subject theory/game pages. Next.js 16 + React 19 + Tailwind CSS 4

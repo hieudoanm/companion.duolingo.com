@@ -73,7 +73,7 @@ Prefer to build it yourself? Clone, install, and build in three steps:
 
 ```bash
 git clone https://github.com/hieudoanm/companion.duolingo.com.git
-cd packages/apps/mobile/tauri
+cd packages/apps/cross/tauri
 pnpm install
 pnpm tauri build
 ```
@@ -103,7 +103,7 @@ Learn words, look them up, and recognise signs — all in one app.
 ### 🔨 Project Foundation
 
 - Monorepo scaffold following the `psychology` app conventions
-  (`packages/apps/mobile/tauri`)
+  (`packages/apps/cross/tauri`)
 - Next.js static export validated against Tauri's `dist` expectations
 - Tauri desktop shell boots and loads the exported Next.js build
 - Shared design system: DaisyUI `duolingo-companion` theme (light default) with
@@ -198,7 +198,7 @@ Duolingo Companion ships as a Tauri 2 desktop app and a static web export.
 
 ```bash
 pnpm build          # static export to out/
-pnpm --filter @duolingo-companion/mobile tauri build   # bundles into src-tauri/target/release/bundle/
+pnpm --filter @duolingo-companion/tauri tauri build   # bundles into src-tauri/target/release/bundle/
 ```
 
 No CI release job — desktop installers are not built by CI; build locally. The
@@ -233,7 +233,7 @@ Releases must be signed with the key whose public half is embedded in
 to GitHub Pages → <https://hieudoanm.github.io/companion.duolingo.com/>. The app
 package builds with no basePath for the Tauri shell; its `out/` can also be
 served statically (see `Dockerfile` / `docker-compose.yaml` in
-`packages/apps/mobile/tauri`).
+`packages/apps/cross/tauri`).
 
 Because of the base path:
 

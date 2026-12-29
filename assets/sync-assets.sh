@@ -11,7 +11,7 @@ set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BRANDING_SVG="$REPO_ROOT/assets/branding/svg"
-APP_PUBLIC="$REPO_ROOT/packages/apps/mobile/tauri/public"
+APP_PUBLIC="$REPO_ROOT/packages/apps/cross/tauri/public"
 LANDING_PUBLIC="$REPO_ROOT/packages/landing/public"
 
 if [ ! -d "$APP_PUBLIC" ] && [ ! -d "$LANDING_PUBLIC" ]; then

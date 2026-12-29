@@ -31,7 +31,7 @@ Rules for working in `assets/`.
 ## Validation
 
 Regenerated PNGs committed alongside the SVG change;
-`packages/landing/public/` + `packages/apps/mobile/tauri/public/` assets in sync
+`packages/landing/public/` + `packages/apps/cross/tauri/public/` assets in sync
 after `sync-assets.sh`.
 
 ## Brand mark

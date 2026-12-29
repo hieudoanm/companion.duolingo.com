@@ -2,7 +2,7 @@
 
 Marketing site for Duolingo Companion — a single-page product overview deployed
 to GitHub Pages under `/companion.duolingo.com/` (`BASE_PATH`). The app itself
-(Tauri desktop/mobile) lives in `packages/apps/mobile/tauri`.
+(Tauri desktop/mobile) lives in `packages/apps/cross/tauri`.
 
 ## Conventions
 

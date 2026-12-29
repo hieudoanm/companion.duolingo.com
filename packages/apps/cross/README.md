@@ -1,4 +1,4 @@
-# packages/apps/mobile — Duolingo Companion app
+# packages/apps/cross — Duolingo Companion app
 
 "I Learn" — a Duolingo-style language learning app: vocabulary flashcards,
 dictionary, sign-language recognition and an ear-training music game. Next.js
@@ -8,7 +8,7 @@ repo-root `docs/` spec series for details.
 
 ## Layout
 
-- `tauri/` (`@duolingo-companion/mobile`) — the app:
+- `tauri/` (`@duolingo-companion/tauri`) — the app:
   - `src/app/` — `/` app hub plus `(app)` route group: `/games/languages` hub,
     `/games/languages/[language]` flashcard decks, per-subject theory/game pages
     under `src/games/{arts,health, humanities,stem}/`

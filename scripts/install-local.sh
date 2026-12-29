@@ -13,13 +13,13 @@ cd "$ROOT"
 pnpm install --frozen-lockfile
 
 if [ "${1:-}" = "--web-only" ]; then
-  pnpm --filter @duolingo-companion/mobile build
-  echo "static export at packages/apps/mobile/tauri/out/ — serve it with any static server"
+  pnpm --filter @duolingo-companion/tauri build
+  echo "static export at packages/apps/cross/tauri/out/ — serve it with any static server"
   exit 0
 fi
 
 # Build the web export, then bundle the Tauri desktop app.
-pnpm --filter @duolingo-companion/mobile build
-pnpm --filter @duolingo-companion/mobile exec tauri build
+pnpm --filter @duolingo-companion/tauri build
+pnpm --filter @duolingo-companion/tauri exec tauri build
 
-echo "bundles written under packages/apps/mobile/tauri/src-tauri/target/release/bundle/"
+echo "bundles written under packages/apps/cross/tauri/src-tauri/target/release/bundle/"

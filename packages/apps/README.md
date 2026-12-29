@@ -9,7 +9,7 @@ flashcards, dictionary, sign-language recognition and ear-training.
 | ------------------------------- | --------------------------------------------------------------------- | ------ |
 | [`mobile/tauri`](mobile/tauri/) | I Learn for Android/iOS — Tauri 2 shell wrapping the static web build | active |
 
-Future platforms slot in as sibling directories — `apps/mobile/…`,
+Future platforms slot in as sibling directories — `apps/cross/…`,
 `apps/desktop/<toolkit>/` — without touching shared logic.
 
 ## Conventions
