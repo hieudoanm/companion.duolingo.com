@@ -68,7 +68,7 @@ pnpm --filter @duolingo-companion/tauri tauri build
 - `.github/workflows/ci-landing.yaml` — `Landing - Build`
   (typecheck/lint/vitest, `next build` with `BASE_PATH=/companion.duolingo.com`,
   Playwright e2e) and `Landing - Deploy` to GitHub Pages on `master`.
-- `.github/workflows/ci-desktop.yaml` — app quality (typecheck/lint/vitest
+- `.github/workflows/ci-cross-tauri.yaml` — app quality (typecheck/lint/vitest
   coverage/build), Playwright e2e, and Rust fmt/clippy/check for `src-tauri`.
 - No release job — desktop installers are not built by CI; `pnpm tauri build`
   locally.

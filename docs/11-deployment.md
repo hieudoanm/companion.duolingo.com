@@ -202,9 +202,9 @@ pnpm --filter @duolingo-companion/tauri tauri build   # bundles into src-tauri/t
 ```
 
 No CI release job — desktop installers are not built by CI; build locally. The
-workflow that covers this app is `.github/workflows/ci-desktop.yaml` (quality,
-e2e, Rust checks). Historically the table below described a multi-platform
-pipeline:
+workflow that covers this app is `.github/workflows/ci-cross-tauri.yaml`
+(quality, e2e, Rust checks). Historically the table below described a
+multi-platform pipeline:
 
 | Platform | Artifacts           |
 | -------- | ------------------- |
