@@ -60,7 +60,4 @@ pnpm dev            # web app on :3000
 
 ## Contributing
 
-- Conventional Commits (commitlint) via git hooks
-- `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm build` before committing
-- No changes to byte-identical shared molecules across `hieudoanm/*` landing
-  sites
+See [CONTRIBUTING.md](CONTRIBUTING.md).

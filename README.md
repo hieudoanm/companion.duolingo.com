@@ -25,14 +25,6 @@ A shared gamification layer tracks XP and daily streaks in IndexedDB.
 | ---------------------------------------------------- | --- |
 | ![Landing](packages/landing/screenshots/00-home.png) |     |
 
-## Tech stack
-
-- Next.js 16 (App Router, static export) + React 19 + TypeScript strict
-- Tailwind CSS 4 with DaisyUI 5 custom themes (`duolingo-light` /
-  `duolingo-dark`)
-- TanStack Query, IndexedDB (`idb`), ONNX Runtime Web + MediaPipe Hands
-- Tauri 2 desktop shell (updater, dialog, notification plugins)
-
 ## Quickstart
 
 ```bash
