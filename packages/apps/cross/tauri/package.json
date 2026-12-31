@@ -2,7 +2,7 @@
   "name": "@duolingo-companion/tauri",
   "version": "0.0.1",
   "private": true,
-  "description": "Duolingo Companion \u2014 Tauri desktop app (Next.js static export + Rust shell)",
+  "description": "Duolingo Companion — Tauri desktop app (Next.js static export + Rust shell)",
   "keywords": [
     "duolingo-companion",
     "education",
@@ -65,7 +65,6 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-icons": "5.7.0",
-    "three": "0.188.0",
     "zustand": "5.1.1"
   },
   "devDependencies": {
@@ -78,7 +77,6 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@types/three": "0.188.0",
     "@vitest/coverage-v8": "5.1.2",
     "babel-plugin-react-compiler": "1.0.0",
     "daisyui": "5.8.3",

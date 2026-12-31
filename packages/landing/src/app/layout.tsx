@@ -10,7 +10,7 @@ const JSON_LD = {
       name: 'Duolingo Companion',
       url: 'https://hieudoanm.github.io/companion.duolingo.com/',
       description:
-        'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
+        'Duolingo-style learning games for every subject — vocabulary, neuroscience, chemistry, geography and more. Free, offline-capable desktop app.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -18,7 +18,7 @@ const JSON_LD = {
       applicationCategory: 'DeveloperApplication',
       operatingSystem: 'Any',
       description:
-        'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
+        'Duolingo-style learning games for every subject — vocabulary, neuroscience, chemistry, geography and more. Free, offline-capable desktop app.',
       url: 'https://hieudoanm.github.io/companion.duolingo.com/',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     },
@@ -28,7 +28,7 @@ const JSON_LD = {
 export const metadata: Metadata = {
   title: 'Duolingo Companion',
   description:
-    'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
+    'Duolingo-style learning games for every subject — vocabulary, neuroscience, chemistry, geography and more. Free, offline-capable desktop app.',
   metadataBase: new URL('https://hieudoanm.github.io/companion.duolingo.com/'),
   keywords: [
     'edtech',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     url: 'https://hieudoanm.github.io/companion.duolingo.com/',
     title: 'Every subject is a game.',
     description:
-      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience, chemistry and geography with calculators, visualisers and quizzes.',
     images: [
       {
         url: '/og/og.png',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Every subject is a game.',
     description:
-      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience, chemistry and geography with calculators, visualisers and quizzes.',
     images: ['/og/og.png'],
   },
   icons: {

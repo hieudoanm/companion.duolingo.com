@@ -7,8 +7,6 @@
 ├── stem/
 │   ├── chemistry/
 │   │   └── [periodic-table.md](./stem/chemistry/periodic-table.md)
-│   ├── maths/
-│   │   └── [probability.md](./stem/maths/probability.md)
 │   └── neuroscience/
 │       ├── neuroimaging/
 │       │   ├── eeg/

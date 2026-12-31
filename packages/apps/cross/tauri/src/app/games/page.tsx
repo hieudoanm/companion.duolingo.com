@@ -9,18 +9,10 @@ import {
   PiEye,
   PiFlask,
   PiGlobeStand,
-  PiMathOperations,
   PiMusicNote,
 } from 'react-icons/pi';
 
 const ITEMS = [
-  {
-    name: 'Maths',
-    description: 'Number curiosities and visual math games',
-    icon: PiMathOperations,
-    href: '/games/maths/',
-    group: 'STEM',
-  },
   {
     name: 'Chemistry',
     description: 'Interactive periodic table of elements',

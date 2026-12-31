@@ -10,8 +10,9 @@ import {
   PiFlask,
   PiGithubLogo,
   PiGlobeStand,
-  PiMathOperations,
   PiMusicNote,
+  PiEye,
+  PiCalendar,
   PiShieldCheck,
 } from 'react-icons/pi';
 import Reveal from '@/components/Reveal';
@@ -31,12 +32,12 @@ const FEATURES = [
   {
     icon: PiCards,
     title: 'Languages first',
-    body: 'Vocabulary flashcards, a dictionary, and sign-language recognition — plus ear-training games for music and maths.',
+    body: 'Vocabulary flashcards, a dictionary, and sign-language recognition — plus an ear-training game for music.',
   },
   {
     icon: PiBrain,
-    title: 'Ten subjects',
-    body: 'From neuroscience models and engineering visualisers to chemistry, history, geography and ophthalmology — one hub, every interest.',
+    title: 'Seven subjects',
+    body: 'From neuroscience models to chemistry, history, geography, music and ophthalmology — one hub, every interest.',
   },
   {
     icon: PiCloudSlash,
@@ -59,7 +60,7 @@ const STEPS = [
   {
     title: 'Pick a subject',
     body: 'The games hub groups every interactive page by field — STEM, humanities, health and arts — with search built in.',
-    snippet: '/games → Maths · Chemistry · Neuroscience · …',
+    snippet: '/games → Chemistry · Neuroscience · Geography · …',
   },
   {
     title: 'Play and explore',
@@ -75,11 +76,12 @@ const STEPS = [
 
 const SUBJECTS = [
   { icon: PiCards, label: 'Languages' },
-  { icon: PiMathOperations, label: 'Maths' },
   { icon: PiFlask, label: 'Chemistry' },
   { icon: PiBrain, label: 'Neuroscience' },
   { icon: PiGlobeStand, label: 'Geography' },
   { icon: PiMusicNote, label: 'Music' },
+  { icon: PiEye, label: 'Ophthalmology' },
+  { icon: PiCalendar, label: 'History' },
 ];
 
 const StepCard: FC<{ step: (typeof STEPS)[number]; index: number }> = ({
@@ -142,7 +144,7 @@ const FlashcardCard: FC = () => (
           </span>
         ))}
         <span className="text-base-content/50 ml-auto font-mono text-xs">
-          +5 more subjects
+          7 subject hubs
         </span>
       </div>
     </div>
@@ -160,9 +162,9 @@ const HomePage: NextPage = () => (
           Every subject is a game.
         </h1>
         <p className="text-base-content/60 mt-4 max-w-lg text-base">
-          Duolingo Companion turns vocabulary, maths, neuroscience, chemistry
-          and more into interactive pages you can play through — self-paced,
-          offline-capable, and free forever.
+          Duolingo Companion turns vocabulary, neuroscience, chemistry,
+          geography and more into interactive pages you can play through —
+          self-paced, offline-capable, and free forever.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <a
@@ -182,7 +184,7 @@ const HomePage: NextPage = () => (
         </div>
         <dl className="mt-8 flex gap-8">
           {[
-            { value: '11', label: 'subjects' },
+            { value: '7', label: 'subjects' },
             { value: '100+', label: 'interactive pages' },
             { value: 'PWA', label: 'offline-capable' },
           ].map(({ value, label }) => (

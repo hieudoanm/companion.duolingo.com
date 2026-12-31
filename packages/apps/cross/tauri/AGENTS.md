@@ -70,7 +70,7 @@ src/games/          # grouped by subject, mirroring the app route groups:
   arts/             # music
   health/           # ophthalmology
   humanities/       # geography, history, languages (incl. sign/, english/)
-  stem/             # chemistry, maths, neuroscience
+  stem/             # chemistry, neuroscience
 src/notes/          # standalone Markdown authoring docs mirroring the theory
                     # pages, one .md per page, indexed by src/notes/TREE.md —
                     # not rendered by the app
@@ -87,7 +87,7 @@ Dockerfile          # nginx image serving the static export
 ## Routes
 
 The full route tree lives in [`docs/routes.md`](../../../docs/routes.md) — hubs,
-theory pages and games under `/games/languages`, `/games/music`, `/games/maths`,
+theory pages and games under `/games/languages`, `/games/music`,
 `/games/chemistry`, `/games/history`, `/games/geography`, `/games/neuroscience`,
 `/games/ophthalmology`.
 

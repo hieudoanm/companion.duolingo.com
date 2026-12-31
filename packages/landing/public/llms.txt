@@ -1,6 +1,6 @@
 # Duolingo Companion
 
-> Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.
+> Duolingo-style learning games for every subject — vocabulary, neuroscience, chemistry, geography and more. Free, offline-capable desktop app.
 
 - Site: https://hieudoanm.github.io/companion.duolingo.com/
 - Source: https://github.com/hieudoanm/companion.duolingo.com

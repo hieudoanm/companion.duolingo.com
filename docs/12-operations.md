@@ -28,8 +28,8 @@ pnpm dev   # dev server on :3000
 - Features are self-contained folders: pure logic in `utils.ts` (no React), UI
   in `index.tsx`. Interactive subject features under `src/games/stem/` use
   `game.ts` for that same pure-logic slot (`utils.ts` is reserved for
-  non-interactive maths features). Pages never import feature internals besides
-  the default export.
+  non-interactive subject features). Pages never import feature internals
+  besides the default export.
 - Explicit types at boundaries; prefer interfaces for object shapes
 - No comments unless explaining a non-obvious invariant
 
