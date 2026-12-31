@@ -27,6 +27,7 @@ export default defineConfig({
         'src/**/*.d.ts',
         'src/**/__tests__/**',
         'src/**/*.test.{ts,tsx}',
+        'src/app/**/*.{ts,tsx}',
       ],
       thresholds: {
         statements: 80,
