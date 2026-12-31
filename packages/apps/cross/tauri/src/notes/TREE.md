@@ -7,27 +7,6 @@
 ├── stem/
 │   ├── chemistry/
 │   │   └── [periodic-table.md](./stem/chemistry/periodic-table.md)
-│   ├── engineering/
-│   │   ├── algorithms/
-│   │   │   ├── [binary-search.md](./stem/engineering/algorithms/binary-search.md)
-│   │   │   ├── [bubble-sort.md](./stem/engineering/algorithms/bubble-sort.md)
-│   │   │   ├── [heap-sort.md](./stem/engineering/algorithms/heap-sort.md)
-│   │   │   ├── [insertion-sort.md](./stem/engineering/algorithms/insertion-sort.md)
-│   │   │   ├── [linear-search.md](./stem/engineering/algorithms/linear-search.md)
-│   │   │   ├── [merge-sort.md](./stem/engineering/algorithms/merge-sort.md)
-│   │   │   ├── [quick-sort.md](./stem/engineering/algorithms/quick-sort.md)
-│   │   │   └── [selection-sort.md](./stem/engineering/algorithms/selection-sort.md)
-│   │   └── data-structures/
-│   │       ├── [array.md](./stem/engineering/data-structures/array.md)
-│   │       ├── [disjoint-set.md](./stem/engineering/data-structures/disjoint-set.md)
-│   │       ├── [fenwick-trees.md](./stem/engineering/data-structures/fenwick-trees.md)
-│   │       ├── [hash-tables.md](./stem/engineering/data-structures/hash-tables.md)
-│   │       ├── [linked-lists.md](./stem/engineering/data-structures/linked-lists.md)
-│   │       ├── [queues.md](./stem/engineering/data-structures/queues.md)
-│   │       ├── [segment-trees.md](./stem/engineering/data-structures/segment-trees.md)
-│   │       ├── [stacks.md](./stem/engineering/data-structures/stacks.md)
-│   │       ├── [suffix-arrays.md](./stem/engineering/data-structures/suffix-arrays.md)
-│   │       └── [trie.md](./stem/engineering/data-structures/trie.md)
 │   ├── maths/
 │   │   └── [probability.md](./stem/maths/probability.md)
 │   └── neuroscience/

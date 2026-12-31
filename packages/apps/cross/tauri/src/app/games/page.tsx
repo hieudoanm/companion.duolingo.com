@@ -11,7 +11,6 @@ import {
   PiGlobeStand,
   PiMathOperations,
   PiMusicNote,
-  PiTreeStructure,
 } from 'react-icons/pi';
 
 const ITEMS = [
@@ -34,13 +33,6 @@ const ITEMS = [
     description: 'Computational models of perception and decision-making',
     icon: PiBrain,
     href: '/games/neuroscience/',
-    group: 'STEM',
-  },
-  {
-    name: 'Engineering',
-    description: 'Data structures and algorithms, visualised step by step',
-    icon: PiTreeStructure,
-    href: '/games/engineering/',
     group: 'STEM',
   },
   {

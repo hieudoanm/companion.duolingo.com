@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     url: 'https://hieudoanm.github.io/companion.duolingo.com/',
     title: 'Learn by playing',
     description:
-      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience and maths with calculators, visualisers and quizzes.',
     images: [
       {
         url: '/og/og.png',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Learn by playing',
     description:
-      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience and maths with calculators, visualisers and quizzes.',
     images: ['/og/og.png'],
   },
   manifest: '/manifest.json',

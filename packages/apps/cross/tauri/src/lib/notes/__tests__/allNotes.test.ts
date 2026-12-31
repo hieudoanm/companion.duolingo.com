@@ -33,7 +33,7 @@ const DANGEROUS = /<script|<iframe|on[a-z]+\s*=|javascript:/i;
 
 describe('every note on disk', () => {
   it('finds the full set of theory notes', () => {
-    expect(notes.length).toBeGreaterThan(30);
+    expect(notes.length).toBeGreaterThan(10);
   });
 
   it.each(notes)('%s parses into a complete note', (path) => {
