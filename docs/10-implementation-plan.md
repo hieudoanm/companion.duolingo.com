@@ -16,7 +16,6 @@
       nav
 - [x] Dictionary: part-of-speech groups, synonym/antonym navigation
 - [x] Sign: webcam recognition with MediaPipe Hands + ONNX inference
-- [x] Music: piano note recognition ear-training game (migrated from `music`)
 - [x] XP/streak progress layer in IndexedDB
 
 ## Phase 3 — Learning experience

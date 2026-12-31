@@ -1,8 +1,8 @@
 # Duolingo Companion
 
 > Duolingo-style language learning — vocabulary, dictionary, sign-language
-> recognition, and music. Run vocabulary drills, look up words, learn ASL, or
-> train your ear. Runs everywhere: phone, tablet, laptop, desktop.
+> recognition. Run vocabulary drills, look up words, or learn ASL. Runs
+> everywhere: phone, tablet, laptop, desktop.
 
 ![Android 14+](https://img.shields.io/badge/Android-14%2B-green)
 ![Linux](https://img.shields.io/badge/Linux-22.04%2B-blue)
@@ -142,16 +142,6 @@ Learn words, look them up, and recognise signs — all in one app.
 - Pure feature extraction in utils: 126-dim vector = 63 landmark offsets + 21
   hand connections × 3 bone vectors, scale-normalised
 - Start/stop lifecycle with camera + inference cleanup on unmount
-
-### 🎵 Music
-
-- Piano note recognition ear-training game (migrated from the `music` app)
-- 12 progressive levels: 1–7 use white keys only, black keys introduced in
-  levels 8–12
-- Game modes: score-based guessing, practice scale, and a Twinkle Twinkle
-  singalong, each with key highlighting feedback
-- Per-note audio samples from `public/audio/3/`, served via `PUBLIC_BASE`
-- High score persisted in localStorage (`music-high-score`)
 
 ### 📊 Progress
 

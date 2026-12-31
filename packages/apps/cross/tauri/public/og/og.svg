@@ -26,8 +26,8 @@
     <text x="490" y="190" font-size="16" letter-spacing="3" fill="#737373">LANGUAGE LEARNING</text>
     <text x="484" y="280" font-size="76" font-weight="700" letter-spacing="-4">duolingo-companion</text>
     <text x="490" y="350" font-size="23" fill="#555555">Vocabulary, dictionary, sign</text>
-    <text x="490" y="386" font-size="23" fill="#555555">language and an ear-training</text>
-    <text x="490" y="422" font-size="23" fill="#555555">music game — Next.js + Tauri.</text>
+    <text x="490" y="386" font-size="23" fill="#555555">language recognition.</text>
+    <text x="490" y="422" font-size="23" fill="#555555">Next.js + Tauri.</text>
   </g>
 
   <!-- Footer -->

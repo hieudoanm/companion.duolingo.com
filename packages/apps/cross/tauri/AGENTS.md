@@ -1,7 +1,7 @@
 # AGENTS.md — packages/apps/cross/tauri
 
 Duolingo-style learning app: vocabulary, dictionary, sign-language recognition,
-music and per-subject theory/game pages. Next.js 16 + React 19 + Tailwind CSS 4
+and per-subject theory/game pages. Next.js 16 + React 19 + Tailwind CSS 4
 (DaisyUI 5) static export packaged with Tauri 2 for desktop.
 
 ## Documentation
@@ -40,9 +40,6 @@ Reference docs live in the repo-root `docs/`:
   `public/audio/` through `src/lib/publicPaths.ts`, which respects
   `NEXT_PUBLIC_BASE_PATH` (empty for the Tauri build)
 - `console.*` stripped in production via `compiler.removeConsole`
-- The `/games/music` game stores its high score in
-  `localStorage['music-high-score']`; levels 1–7 are white keys only, black keys
-  appear from level 8
 
 ## Commands
 
@@ -67,7 +64,6 @@ src/components/
   organisms/        # Header
   templates/        # GamesTemplate, TheoryTemplate, Note/Error templates
 src/games/          # grouped by subject, mirroring the app route groups:
-  arts/             # music
   health/           # ophthalmology
   humanities/       # geography, history, languages (incl. sign/, english/)
   stem/             # chemistry, neuroscience
@@ -87,8 +83,8 @@ Dockerfile          # nginx image serving the static export
 ## Routes
 
 The full route tree lives in [`docs/routes.md`](../../../docs/routes.md) — hubs,
-theory pages and games under `/games/languages`, `/games/music`,
-`/games/chemistry`, `/games/history`, `/games/geography`, `/games/neuroscience`,
+theory pages and games under `/games/languages`, `/games/chemistry`,
+`/games/history`, `/games/geography`, `/games/neuroscience`,
 `/games/ophthalmology`.
 
 ## Validation

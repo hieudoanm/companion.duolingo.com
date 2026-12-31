@@ -19,8 +19,6 @@ Routes are sorted alphabetically; hub descendants are nested bullets.
     `generateStaticParams`
   - `/games/languages/english` — dictionary
   - `/games/languages/sign` — sign-language recognition
-- `/games/music` — ear-training game (migrated from the `music` app)
-  - `/games/music/pitch` — pitch training
 - `/games/neuroscience` — neuroscience hub
   - `/games/neuroscience/brain-atlas` — anatomical index; one page per division
   - `/games/neuroscience/brain-atlas/<division>` — cerebral-cortex,

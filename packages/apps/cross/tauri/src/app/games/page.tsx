@@ -9,7 +9,6 @@ import {
   PiEye,
   PiFlask,
   PiGlobeStand,
-  PiMusicNote,
 } from 'react-icons/pi';
 
 const ITEMS = [
@@ -54,13 +53,6 @@ const ITEMS = [
     icon: PiEye,
     href: '/games/ophthalmology/',
     group: 'Health',
-  },
-  {
-    name: 'Music',
-    description: 'Piano note recognition ear-training game',
-    icon: PiMusicNote,
-    href: '/games/music/',
-    group: 'Arts',
   },
 ];
 
