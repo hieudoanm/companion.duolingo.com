@@ -18,7 +18,6 @@ test('games hub lists all course cards', async ({ page }) => {
     'chemistry',
     'geography',
     'maths',
-    'psychology',
     'ophthalmology',
   ]) {
     await expect(page.getByTestId(`tool-card-${slug}`)).toBeVisible();

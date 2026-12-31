@@ -12,7 +12,6 @@ import {
   PiMathOperations,
   PiMusicNote,
   PiTreeStructure,
-  PiUsers,
 } from 'react-icons/pi';
 
 const ITEMS = [
@@ -70,13 +69,6 @@ const ITEMS = [
     description: 'Vision training tools',
     icon: PiEye,
     href: '/games/ophthalmology/',
-    group: 'Health',
-  },
-  {
-    name: 'Psychology',
-    description: 'Validated self-report assessment scales',
-    icon: PiUsers,
-    href: '/games/psychology/',
     group: 'Health',
   },
   {

@@ -21,7 +21,7 @@ src/
 │   ├── atoms/      # Button, Badge, OfflineBadge, ThemeToggle
 │   ├── organisms/  # Header
 │   └── templates/  # GamesTemplate, theory/note/error templates
-├── games/      # languages/ (incl. sign/, english/), music/, history/, psychology/
+├── games/      # languages/ (incl. sign/, english/), music/, history/
 │               #   — index.tsx + utils.ts each
 ├── hooks/      # useTheme, useProgress, useOffline, useSWRegister, useUpdater
 ├── lib/        # progress.ts, native/, publicPaths.ts
@@ -35,8 +35,8 @@ App Router with static export:
 
 - `/` — marketing home (hero, features, how-it-works, CTA)
 - `/games` — games hub (subject index; the former `/` course grid)
-- `/games/languages`, `/games/music`, `/games/history`, `/games/psychology` —
-  one page per game (or hub) under `games/`, rendering its feature directly
+- `/games/languages`, `/games/music`, `/games/history` — one page per game (or
+  hub) under `games/`, rendering its feature directly
 - `/games/languages/english` — dictionary under the languages hub
 - `/games/languages/sign` — sign-language recognition under the languages hub
 - `error.tsx` / `not-found.tsx` / `forbidden.tsx` / `unauthorized.tsx` /
