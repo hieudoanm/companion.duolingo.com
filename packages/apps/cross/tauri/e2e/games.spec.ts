@@ -16,7 +16,6 @@ test('games hub lists all course cards', async ({ page }) => {
     'languages',
     'music',
     'chemistry',
-    'economics',
     'geography',
     'maths',
     'psychology',

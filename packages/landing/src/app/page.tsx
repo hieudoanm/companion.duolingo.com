@@ -35,8 +35,8 @@ const FEATURES = [
   },
   {
     icon: PiBrain,
-    title: 'Eleven subjects',
-    body: 'From neuroscience models and economics to chemistry, history, geography and ophthalmology — one hub, every interest.',
+    title: 'Ten subjects',
+    body: 'From neuroscience models and engineering visualisers to chemistry, history, geography and ophthalmology — one hub, every interest.',
   },
   {
     icon: PiCloudSlash,

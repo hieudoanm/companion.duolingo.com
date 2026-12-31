@@ -1,10 +1,6 @@
 import type { FC } from 'react';
 
-import { PayoffMatrix } from '@/components/molecules/PayoffMatrix';
-
-const EMBEDS: Record<string, FC> = {
-  PayoffMatrix,
-};
+const EMBEDS: Record<string, FC> = {};
 
 export const resolveEmbed = (name: string): FC => {
   const embed = EMBEDS[name];

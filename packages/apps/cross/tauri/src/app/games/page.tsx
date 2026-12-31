@@ -3,7 +3,6 @@
 import { GamesTemplate } from '@/components/templates/GamesTemplate';
 import { NextPage } from 'next';
 import {
-  PiBank,
   PiBrain,
   PiCalendar,
   PiCards,
@@ -44,13 +43,6 @@ const ITEMS = [
     icon: PiTreeStructure,
     href: '/games/engineering/',
     group: 'STEM',
-  },
-  {
-    name: 'Economics',
-    description: 'Game theory, markets, behavioral and macro concepts',
-    icon: PiBank,
-    href: '/games/economics/',
-    group: 'Humanities',
   },
   {
     name: 'Geography',

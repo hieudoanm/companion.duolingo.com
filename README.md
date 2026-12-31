@@ -13,7 +13,7 @@ Duolingo Companion bundles language-learning tools in one offline-first app:
 | **Dictionary** | Word lookup with definitions grouped by part of speech and linked synonyms/antonyms |
 | **Languages**  | 100+ language decks under `/games/languages`                                        |
 | **Sign**       | Real-time sign-language letter recognition from the webcam (MediaPipe Hands + ONNX) |
-| **Games**      | Theory pages and mini-games across economics, engineering, maths, neuroscience, …   |
+| **Games**      | Theory pages and mini-games across engineering, maths, neuroscience, geography, …   |
 
 A shared gamification layer tracks XP and daily streaks in IndexedDB.
 

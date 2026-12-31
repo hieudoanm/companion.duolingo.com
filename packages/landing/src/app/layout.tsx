@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     url: 'https://hieudoanm.github.io/companion.duolingo.com/',
     title: 'Every subject is a game.',
     description:
-      'Vocabulary, economics, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
     images: [
       {
         url: '/og/og.png',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Every subject is a game.',
     description:
-      'Vocabulary, economics, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
+      'Vocabulary, neuroscience, maths and engineering with calculators, visualisers and quizzes.',
     images: ['/og/og.png'],
   },
   icons: {

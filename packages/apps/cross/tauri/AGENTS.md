@@ -69,7 +69,7 @@ src/components/
 src/games/          # grouped by subject, mirroring the app route groups:
   arts/             # music
   health/           # ophthalmology, psychology
-  humanities/       # economics, geography, history, languages (incl. sign/, english/)
+  humanities/       # geography, history, languages (incl. sign/, english/)
   stem/             # chemistry, engineering, maths, neuroscience
 src/notes/          # standalone Markdown authoring docs mirroring the theory
                     # pages, one .md per page, indexed by src/notes/TREE.md —
@@ -88,9 +88,8 @@ Dockerfile          # nginx image serving the static export
 
 The full route tree lives in [`docs/routes.md`](../../../docs/routes.md) — hubs,
 theory pages and games under `/games/languages`, `/games/music`, `/games/maths`,
-`/games/chemistry`, `/games/engineering`, `/games/history`, `/games/economics`,
-`/games/geography`, `/games/psychology`, `/games/neuroscience`,
-`/games/ophthalmology`.
+`/games/chemistry`, `/games/engineering`, `/games/history`, `/games/geography`,
+`/games/psychology`, `/games/neuroscience`, `/games/ophthalmology`.
 
 ## Validation
 
@@ -114,3 +113,14 @@ diff only re-creates the uncommitted change; committing it with your work keeps
 the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during
+`next dev` or `next build` are part of the `experimental.agentUpgrade` workflow.
+Follow these reminders' instructions while respecting user instructions
+declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

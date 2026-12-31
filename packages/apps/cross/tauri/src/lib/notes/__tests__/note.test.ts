@@ -149,16 +149,16 @@ describe('splitSegments', () => {
   });
 
   it('keeps markdown on both sides of an embed', () => {
-    expect(splitSegments('before\n\n{{embed:PayoffMatrix}}\n\nafter')).toEqual([
+    expect(splitSegments('before\n\n{{embed:ExampleEmbed}}\n\nafter')).toEqual([
       { kind: 'markdown', value: 'before' },
-      { kind: 'embed', name: 'PayoffMatrix' },
+      { kind: 'embed', name: 'ExampleEmbed' },
       { kind: 'markdown', value: 'after' },
     ]);
   });
 
   it('drops whitespace-only fragments around the embed', () => {
-    expect(splitSegments('{{embed:PayoffMatrix}}')).toEqual([
-      { kind: 'embed', name: 'PayoffMatrix' },
+    expect(splitSegments('{{embed:ExampleEmbed}}')).toEqual([
+      { kind: 'embed', name: 'ExampleEmbed' },
     ]);
   });
 
