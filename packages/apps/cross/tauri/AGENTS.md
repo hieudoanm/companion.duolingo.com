@@ -64,7 +64,6 @@ src/components/
   organisms/        # Header
   templates/        # GamesTemplate, TheoryTemplate, Note/Error templates
 src/games/          # grouped by subject, mirroring the app route groups:
-  health/           # ophthalmology
   humanities/       # geography, history, languages (incl. sign/, english/)
   stem/             # chemistry, neuroscience
 src/notes/          # standalone Markdown authoring docs mirroring the theory
@@ -84,8 +83,7 @@ Dockerfile          # nginx image serving the static export
 
 The full route tree lives in [`docs/routes.md`](../../../docs/routes.md) — hubs,
 theory pages and games under `/games/languages`, `/games/chemistry`,
-`/games/history`, `/games/geography`, `/games/neuroscience`,
-`/games/ophthalmology`.
+`/games/history`, `/games/geography` and `/games/neuroscience`.
 
 ## Validation
 

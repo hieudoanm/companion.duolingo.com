@@ -12,11 +12,11 @@ test('games hub lists all course cards', async ({ page }) => {
   await expect(
     page.getByRole('heading', { name: 'Duolingo Companion' })
   ).toBeVisible();
-  for (const slug of ['languages', 'chemistry', 'geography', 'ophthalmology']) {
+  for (const slug of ['languages', 'chemistry', 'geography']) {
     await expect(page.getByTestId(`tool-card-${slug}`)).toBeVisible();
   }
   await expect(page.getByTestId('tool-card-history')).toBeVisible();
-  for (const group of ['Humanities', 'Health', 'STEM']) {
+  for (const group of ['Humanities', 'STEM']) {
     await expect(page.getByRole('heading', { name: group })).toBeVisible();
   }
 });

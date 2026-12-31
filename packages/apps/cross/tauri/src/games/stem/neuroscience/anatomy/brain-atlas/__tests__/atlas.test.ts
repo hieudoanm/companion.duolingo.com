@@ -197,10 +197,10 @@ describe('validateAtlas', () => {
   it('reports a division route outside the atlas', () => {
     const problems = validateAtlas(
       [root],
-      [{ id: 'cerebrum', route: '/games/ophthalmology/vision' }]
+      [{ id: 'cerebrum', route: '/games/languages' }]
     );
     expect(problems).toContain(
-      'division route is outside the atlas: /games/ophthalmology/vision'
+      'division route is outside the atlas: /games/languages'
     );
   });
 });

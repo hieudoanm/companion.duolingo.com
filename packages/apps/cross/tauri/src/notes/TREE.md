@@ -1,9 +1,6 @@
 # TREE
 
 ```text
-├── health/
-│   └── ophthalmology/
-│       └── [vision.md](./health/ophthalmology/vision.md)
 ├── stem/
 │   ├── chemistry/
 │   │   └── [periodic-table.md](./stem/chemistry/periodic-table.md)

@@ -49,11 +49,3 @@ Routes are sorted alphabetically; hub descendants are nested bullets.
   there. Two asymmetries are expected: the `(tasks)` routes have no game code,
   and `qeeg`/`fmri`/`fnirs` are reference-only. A game folder that needs another
   game's internals is a signal to promote the piece to `shared/`.
-
-- `/games/ophthalmology` — migrated from the `eyes` app as standalone components
-  under `src/games/ophthalmology/`
-  - `/games/ophthalmology/vision` — theory
-  - `/games/ophthalmology/vision/<chart>` — visual acuity tests:
-    - logmar
-    - snellen
-    - tumbling-e

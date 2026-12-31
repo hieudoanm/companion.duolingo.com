@@ -6,7 +6,6 @@ import {
   PiBrain,
   PiCalendar,
   PiCards,
-  PiEye,
   PiFlask,
   PiGlobeStand,
 } from 'react-icons/pi';
@@ -46,13 +45,6 @@ const ITEMS = [
     icon: PiCards,
     href: '/games/languages/',
     group: 'Humanities',
-  },
-  {
-    name: 'Ophthalmology',
-    description: 'Vision training tools',
-    icon: PiEye,
-    href: '/games/ophthalmology/',
-    group: 'Health',
   },
 ];
 
