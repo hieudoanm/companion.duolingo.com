@@ -2,11 +2,45 @@ import type { Metadata, Viewport } from 'next';
 import type { FC, ReactNode } from 'react';
 import '@/styles/globals.css';
 
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'Duolingo Companion',
+      url: 'https://hieudoanm.github.io/companion.duolingo.com/',
+      description:
+        'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'Duolingo Companion',
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Any',
+      description:
+        'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
+      url: 'https://hieudoanm.github.io/companion.duolingo.com/',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   title: 'Duolingo Companion',
   description:
     'Duolingo-style learning games for every subject — vocabulary, maths, neuroscience, chemistry and more. Free, offline-capable desktop app.',
   metadataBase: new URL('https://hieudoanm.github.io/companion.duolingo.com/'),
+  keywords: [
+    'edtech',
+    'education',
+    'language-learning',
+    'nextjs',
+    'pwa',
+    'react',
+    'sign-language',
+    'spaced-repetition',
+    'hieudoanm',
+  ],
   openGraph: {
     type: 'website',
     siteName: 'Duolingo Companion',
@@ -48,6 +82,10 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
   <html lang="en" data-theme="duolingo-light">
     <body className="bg-base-100 text-base-content min-h-screen font-mono">
       {children}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+      />
     </body>
   </html>
 );

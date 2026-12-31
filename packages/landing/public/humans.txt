@@ -1,0 +1,9 @@
+/* TEAM */
+Project: Duolingo Companion
+Site: https://hieudoanm.github.io/companion.duolingo.com/
+Source: https://github.com/hieudoanm/companion.duolingo.com
+
+/* SITE */
+Last update: 2026/02/24
+Language: English
+Doctype: HTML5
