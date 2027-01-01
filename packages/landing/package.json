@@ -1,5 +1,5 @@
 {
-  "name": "@duolingo-companion/landing",
+  "name": "@companion.duolingo.com/landing",
   "version": "0.0.1",
   "private": true,
   "description": "Duolingo Companion \u2014 marketing site (Next.js static export \u2192 GitHub Pages)",

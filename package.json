@@ -1,5 +1,5 @@
 {
-  "name": "@duolingo-companion/workspace",
+  "name": "@companion.duolingo.com/workspace",
   "version": "0.0.1",
   "private": true,
   "description": "duolingo-companion — I Learn: language learning app (web + Tauri desktop)",

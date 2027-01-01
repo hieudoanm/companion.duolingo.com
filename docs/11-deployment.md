@@ -188,7 +188,7 @@ Duolingo Companion ships as a Tauri 2 desktop app and a static web export.
 
 ```bash
 pnpm build          # static export to out/
-pnpm --filter @duolingo-companion/tauri tauri build   # bundles into src-tauri/target/release/bundle/
+pnpm --filter @companion.duolingo.com/tauri tauri build   # bundles into src-tauri/target/release/bundle/
 ```
 
 No CI release job — desktop installers are not built by CI; build locally. The

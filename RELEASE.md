@@ -37,8 +37,8 @@ Or build from source:
 git clone https://github.com/hieudoanm/companion.duolingo.com
 cd duolingo-companion
 pnpm install
-pnpm --filter @duolingo-companion/tauri build   # → packages/apps/cross/tauri/out/
-pnpm --filter @duolingo-companion/tauri tauri build   # desktop installers (not published by CI)
+pnpm --filter @companion.duolingo.com/tauri build   # → packages/apps/cross/tauri/out/
+pnpm --filter @companion.duolingo.com/tauri tauri build   # desktop installers (not published by CI)
 ```
 
 ## Quick start

@@ -35,7 +35,7 @@ pnpm test             # Vitest unit tests
 pnpm test:e2e         # Playwright
 ```
 
-Desktop app: `pnpm --filter @duolingo-companion/tauri tauri dev|build`, or
+Desktop app: `pnpm --filter @companion.duolingo.com/tauri tauri dev|build`, or
 `./scripts/install-local.sh` to build installers from source /
 `./scripts/install.sh` to fetch the latest release.
 

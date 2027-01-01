@@ -8,7 +8,7 @@ repo-root `docs/` spec series for details.
 
 ## Layout
 
-- `tauri/` (`@duolingo-companion/tauri`) — the app:
+- `tauri/` (`@companion.duolingo.com/tauri`) — the app:
   - `src/app/` — `/` app hub plus `(app)` route group: `/games/languages` hub,
     `/games/languages/[language]` flashcard decks, per-subject theory/game pages
     under `src/games/{arts,health, humanities,stem}/`

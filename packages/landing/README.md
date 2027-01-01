@@ -1,4 +1,4 @@
-# @duolingo-companion/landing
+# @companion.duolingo.com/landing
 
 "I Learn" — Duolingo-style language learning: vocabulary flashcards, dictionary,
 sign-language recognition and ear-training games. Next.js 16 + React 19 +

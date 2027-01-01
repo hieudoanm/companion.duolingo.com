@@ -35,13 +35,13 @@ pnpm test           # vitest (serialised)
 pnpm format         # prettier --write
 ```
 
-App specifics (`packages/apps/cross/tauri`, `@duolingo-companion/tauri`):
+App specifics (`packages/apps/cross/tauri`, `@companion.duolingo.com/tauri`):
 
 ```bash
-pnpm --filter @duolingo-companion/tauri dev         # web app on :3100
-pnpm --filter @duolingo-companion/tauri test:e2e   # Playwright
-pnpm --filter @duolingo-companion/tauri tauri dev  # desktop shell
-pnpm --filter @duolingo-companion/tauri tauri build
+pnpm --filter @companion.duolingo.com/tauri dev         # web app on :3100
+pnpm --filter @companion.duolingo.com/tauri test:e2e   # Playwright
+pnpm --filter @companion.duolingo.com/tauri tauri dev  # desktop shell
+pnpm --filter @companion.duolingo.com/tauri tauri build
 ./scripts/install-local.sh              # build web export + desktop bundle
 ./scripts/install.sh                    # download latest release installer
 ```
